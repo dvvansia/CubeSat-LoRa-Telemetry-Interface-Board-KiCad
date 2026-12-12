@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "P07_LoRa")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Footprints/P07_LoRa.pretty")(options "")(descr "Project 07 footprints: EBYTE E220-900T22D DIP + SMA"))
+)

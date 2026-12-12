@@ -1,0 +1,1664 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source><workspace>/CubeSat_LoRa_Telemetry_Interface_Board\01_KiCad_Project\CubeSat_LoRa_Telemetry.kicad_sch</source>
+    <date>2026-12-11T21:59:50+0100</date>
+    <tool>Eeschema 9.0.7</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>CubeSat LoRa Telemetry Interface Board - 00 ROOT</title>
+        <company>Educational bench design - NOT flight qualified, NOT RF tested</company>
+        <rev>0.1</rev>
+        <date>2026-12-11</date>
+        <source>CubeSat_LoRa_Telemetry.kicad_sch</source>
+        <comment number="1" value="Sheet 00 ROOT - system architecture"/>
+        <comment number="2" value="Hierarchical sheets 01-06"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/POWER_INPUT_PROTECTION/" tstamps="/785f3404-d9fc-57f9-9688-c5c7b0183489/">
+      <title_block>
+        <title>P07 - 01 POWER_INPUT_PROTECTION</title>
+        <company>Educational bench design - NOT flight qualified, NOT RF tested</company>
+        <rev>0.1</rev>
+        <date>2026-12-11</date>
+        <source>01_POWER_INPUT_PROTECTION.kicad_sch</source>
+        <comment number="1" value="Sheet 01 POWER_INPUT_PROTECTION"/>
+        <comment number="2" value="Parent: ROOT (CubeSat_LoRa_Telemetry.kicad_sch)"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/RADIO_MODULE_INTERFACE/" tstamps="/28bbaa4c-2264-5347-9270-ad9bb1b19730/">
+      <title_block>
+        <title>P07 - 02 RADIO_MODULE_INTERFACE</title>
+        <company>Educational bench design - NOT flight qualified, NOT RF tested</company>
+        <rev>0.1</rev>
+        <date>2026-12-11</date>
+        <source>02_RADIO_MODULE_INTERFACE.kicad_sch</source>
+        <comment number="1" value="Sheet 02 RADIO_MODULE_INTERFACE"/>
+        <comment number="2" value="Parent: ROOT (CubeSat_LoRa_Telemetry.kicad_sch)"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/OBC_UART_INTERFACE/" tstamps="/762a5cf0-b9d3-5529-aeeb-06c7d57665bb/">
+      <title_block>
+        <title>P07 - 03 OBC_UART_INTERFACE</title>
+        <company>Educational bench design - NOT flight qualified, NOT RF tested</company>
+        <rev>0.1</rev>
+        <date>2026-12-11</date>
+        <source>03_OBC_UART_INTERFACE.kicad_sch</source>
+        <comment number="1" value="Sheet 03 OBC_UART_INTERFACE"/>
+        <comment number="2" value="Parent: ROOT (CubeSat_LoRa_Telemetry.kicad_sch)"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="5" name="/MODE_CONTROL_STATUS/" tstamps="/b8f57c9d-2cfc-550c-8d8e-f0aff77430cd/">
+      <title_block>
+        <title>P07 - 04 MODE_CONTROL_STATUS</title>
+        <company>Educational bench design - NOT flight qualified, NOT RF tested</company>
+        <rev>0.1</rev>
+        <date>2026-12-11</date>
+        <source>04_MODE_CONTROL_STATUS.kicad_sch</source>
+        <comment number="1" value="Sheet 04 MODE_CONTROL_STATUS"/>
+        <comment number="2" value="Parent: ROOT (CubeSat_LoRa_Telemetry.kicad_sch)"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="6" name="/ANTENNA_INTERFACE/" tstamps="/512ad227-3865-5b46-92f8-74a5883dd894/">
+      <title_block>
+        <title>P07 - 05 ANTENNA_INTERFACE</title>
+        <company>Educational bench design - NOT flight qualified, NOT RF tested</company>
+        <rev>0.1</rev>
+        <date>2026-12-11</date>
+        <source>05_ANTENNA_INTERFACE.kicad_sch</source>
+        <comment number="1" value="Sheet 05 ANTENNA_INTERFACE"/>
+        <comment number="2" value="Parent: ROOT (CubeSat_LoRa_Telemetry.kicad_sch)"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="7" name="/TEST_AND_DEBUG/" tstamps="/d91cac25-b066-5eb8-8455-6a30dc825b28/">
+      <title_block>
+        <title>P07 - 06 TEST_AND_DEBUG</title>
+        <company>Educational bench design - NOT flight qualified, NOT RF tested</company>
+        <rev>0.1</rev>
+        <date>2026-12-11</date>
+        <source>06_TEST_AND_DEBUG.kicad_sch</source>
+        <comment number="1" value="Sheet 06 TEST_AND_DEBUG"/>
+        <comment number="2" value="Parent: ROOT (CubeSat_LoRa_Telemetry.kicad_sch)"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>47uF</value>
+      <footprint>Capacitor_SMD:C_1210_3225Metric</footprint>
+      <description>Ceramic capacitor</description>
+      <fields>
+        <field name="Spec">47uF 10V X5R 10% 1210</field>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM32ER61A476KE20L (or equivalent)</field>
+        <field name="Footprint">Capacitor_SMD:C_1210_3225Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Ceramic capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Spec" value="47uF 10V X5R 10% 1210"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM32ER61A476KE20L (or equivalent)"/>
+      <property name="Sheetname" value="POWER_INPUT_PROTECTION"/>
+      <property name="Sheetfile" value="Schematic/01_POWER_INPUT_PROTECTION.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/POWER_INPUT_PROTECTION/" tstamps="/785f3404-d9fc-57f9-9688-c5c7b0183489/"/>
+      <tstamps>a80dcc59-e967-55c3-935d-97f57a87dd1d</tstamps>
+    </comp>
+    <comp ref="D1">
+      <value>SMAJ6.0A</value>
+      <footprint>Diode_SMD:D_SMA</footprint>
+      <datasheet>https://www.littelfuse.com/assetdocs/littelfuse-tvs-diode-smaj-datasheet</datasheet>
+      <description>400W unidirectional Transient Voltage Suppressor, 6.0Vr, SMA(DO-214AC)</description>
+      <fields>
+        <field name="Manufacturer">Littelfuse</field>
+        <field name="MPN">SMAJ6.0A</field>
+        <field name="Spec">TVS uni, VR 6.0 V, VBR 6.67-7.37 V, VC 10.3 V @ 38.8 A, SMA (pad 1 = cathode)</field>
+        <field name="Footprint">Diode_SMD:D_SMA</field>
+        <field name="Datasheet">https://www.littelfuse.com/assetdocs/littelfuse-tvs-diode-smaj-datasheet</field>
+        <field name="Description">400W unidirectional Transient Voltage Suppressor, 6.0Vr, SMA(DO-214AC)</field>
+      </fields>
+      <libsource lib="Diode" part="SMAJ6.0A" description="400W unidirectional Transient Voltage Suppressor, 6.0Vr, SMA(DO-214AC)"/>
+      <property name="Manufacturer" value="Littelfuse"/>
+      <property name="MPN" value="SMAJ6.0A"/>
+      <property name="Spec" value="TVS uni, VR 6.0 V, VBR 6.67-7.37 V, VC 10.3 V @ 38.8 A, SMA (pad 1 = cathode)"/>
+      <property name="Sheetname" value="POWER_INPUT_PROTECTION"/>
+      <property name="Sheetfile" value="Schematic/01_POWER_INPUT_PROTECTION.kicad_sch"/>
+      <property name="ki_keywords" value="unidirectional diode TVS voltage suppressor"/>
+      <property name="ki_fp_filters" value="D*SMA*"/>
+      <sheetpath names="/POWER_INPUT_PROTECTION/" tstamps="/785f3404-d9fc-57f9-9688-c5c7b0183489/"/>
+      <tstamps>39ef9d34-f2c1-5d64-8664-978b46f31487</tstamps>
+    </comp>
+    <comp ref="D2">
+      <value>LED_GREEN</value>
+      <footprint>LED_SMD:LED_0805_2012Metric</footprint>
+      <datasheet>https://www.kingbrightusa.com/images/catalog/SPEC/APT2012SGC.pdf</datasheet>
+      <description>Light emitting diode</description>
+      <fields>
+        <field name="Manufacturer">Kingbright</field>
+        <field name="MPN">APT2012SGC</field>
+        <field name="Spec">Green LED 0805</field>
+        <field name="Footprint">LED_SMD:LED_0805_2012Metric</field>
+        <field name="Datasheet">https://www.kingbrightusa.com/images/catalog/SPEC/APT2012SGC.pdf</field>
+        <field name="Description">Light emitting diode</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="Manufacturer" value="Kingbright"/>
+      <property name="MPN" value="APT2012SGC"/>
+      <property name="Spec" value="Green LED 0805"/>
+      <property name="Sheetname" value="POWER_INPUT_PROTECTION"/>
+      <property name="Sheetfile" value="Schematic/01_POWER_INPUT_PROTECTION.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/POWER_INPUT_PROTECTION/" tstamps="/785f3404-d9fc-57f9-9688-c5c7b0183489/"/>
+      <tstamps>2335cacb-85bb-5c0e-b50d-71cf570e535e</tstamps>
+    </comp>
+    <comp ref="F1">
+      <value>0.75A PTC</value>
+      <footprint>Fuse:Fuse_1812_4532Metric</footprint>
+      <datasheet>https://www.bourns.com/docs/product-datasheets/mf-msmf.pdf</datasheet>
+      <description>Resettable fuse, polymeric positive temperature coefficient</description>
+      <fields>
+        <field name="Manufacturer">Bourns</field>
+        <field name="MPN">MF-MSMF075/16X</field>
+        <field name="Spec">PTC, Ihold 0.75 A, Itrip 1.5 A, 16 V, R 0.11-0.45 Ohm, 1812</field>
+        <field name="Footprint">Fuse:Fuse_1812_4532Metric</field>
+        <field name="Datasheet">https://www.bourns.com/docs/product-datasheets/mf-msmf.pdf</field>
+        <field name="Description">Resettable fuse, polymeric positive temperature coefficient</field>
+      </fields>
+      <libsource lib="Device" part="Polyfuse" description="Resettable fuse, polymeric positive temperature coefficient"/>
+      <property name="Manufacturer" value="Bourns"/>
+      <property name="MPN" value="MF-MSMF075/16X"/>
+      <property name="Spec" value="PTC, Ihold 0.75 A, Itrip 1.5 A, 16 V, R 0.11-0.45 Ohm, 1812"/>
+      <property name="Sheetname" value="POWER_INPUT_PROTECTION"/>
+      <property name="Sheetfile" value="Schematic/01_POWER_INPUT_PROTECTION.kicad_sch"/>
+      <property name="ki_keywords" value="resettable fuse PTC PPTC polyfuse polyswitch"/>
+      <property name="ki_fp_filters" value="*polyfuse* *PTC*"/>
+      <sheetpath names="/POWER_INPUT_PROTECTION/" tstamps="/785f3404-d9fc-57f9-9688-c5c7b0183489/"/>
+      <tstamps>0b22ebb5-7eaa-5653-a897-9974d83b93eb</tstamps>
+    </comp>
+    <comp ref="J1">
+      <value>PWR_IN_3V0-5V5</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <datasheet>https://www.jst-mfg.com/product/pdf/eng/eXH.pdf</datasheet>
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="Manufacturer">JST</field>
+        <field name="MPN">B2B-XH-A(LF)(SN)</field>
+        <field name="Spec">2-pin 2.50 mm, 3 A; pin 1 supply, pin 2 GND (same as PDU J4)</field>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet">https://www.jst-mfg.com/product/pdf/eng/eXH.pdf</field>
+        <field name="Description">Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Manufacturer" value="JST"/>
+      <property name="MPN" value="B2B-XH-A(LF)(SN)"/>
+      <property name="Spec" value="2-pin 2.50 mm, 3 A; pin 1 supply, pin 2 GND (same as PDU J4)"/>
+      <property name="Sheetname" value="POWER_INPUT_PROTECTION"/>
+      <property name="Sheetfile" value="Schematic/01_POWER_INPUT_PROTECTION.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/POWER_INPUT_PROTECTION/" tstamps="/785f3404-d9fc-57f9-9688-c5c7b0183489/"/>
+      <tstamps>35b8706c-4d15-5d96-914d-94b3ae9e26db</tstamps>
+    </comp>
+    <comp ref="Q1">
+      <value>DMG2301L</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>https://www.diodes.com/assets/Datasheets/DMG2301L.pdf</datasheet>
+      <description>-3A Id, -20V Vds, P-Channel MOSFET, SOT-23</description>
+      <fields>
+        <field name="Manufacturer">Diodes Inc.</field>
+        <field name="MPN">DMG2301L-7</field>
+        <field name="Spec">P-MOSFET -20 V, VGS +/-8 V, RDS(on) 150 mOhm @ -2.5 V, SOT-23 (1 G 2 S 3 D)</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.diodes.com/assets/Datasheets/DMG2301L.pdf</field>
+        <field name="Description">-3A Id, -20V Vds, P-Channel MOSFET, SOT-23</field>
+      </fields>
+      <libsource lib="Transistor_FET" part="DMG2301L" description="-3A Id, -20V Vds, P-Channel MOSFET, SOT-23"/>
+      <property name="Manufacturer" value="Diodes Inc."/>
+      <property name="MPN" value="DMG2301L-7"/>
+      <property name="Spec" value="P-MOSFET -20 V, VGS +/-8 V, RDS(on) 150 mOhm @ -2.5 V, SOT-23 (1 G 2 S 3 D)"/>
+      <property name="Sheetname" value="POWER_INPUT_PROTECTION"/>
+      <property name="Sheetfile" value="Schematic/01_POWER_INPUT_PROTECTION.kicad_sch"/>
+      <property name="ki_keywords" value="P-Channel MOSFET"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/POWER_INPUT_PROTECTION/" tstamps="/785f3404-d9fc-57f9-9688-c5c7b0183489/"/>
+      <tstamps>584f684d-db89-539a-ba01-981ddc80ff24</tstamps>
+    </comp>
+    <comp ref="R1">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Chip resistor</description>
+      <fields>
+        <field name="Spec">100k 1% 0.1W thick film 0603</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-07100KL (or equivalent)</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Chip resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Spec" value="100k 1% 0.1W thick film 0603"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-07100KL (or equivalent)"/>
+      <property name="Sheetname" value="POWER_INPUT_PROTECTION"/>
+      <property name="Sheetfile" value="Schematic/01_POWER_INPUT_PROTECTION.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/POWER_INPUT_PROTECTION/" tstamps="/785f3404-d9fc-57f9-9688-c5c7b0183489/"/>
+      <tstamps>294001fd-2d6a-55f5-8c60-b0aa872fecb3</tstamps>
+    </comp>
+    <comp ref="R7">
+      <value>1k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Chip resistor</description>
+      <fields>
+        <field name="Spec">1k 1% 0.1W thick film 0603</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-071KL (or equivalent)</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Chip resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Spec" value="1k 1% 0.1W thick film 0603"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-071KL (or equivalent)"/>
+      <property name="Sheetname" value="POWER_INPUT_PROTECTION"/>
+      <property name="Sheetfile" value="Schematic/01_POWER_INPUT_PROTECTION.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/POWER_INPUT_PROTECTION/" tstamps="/785f3404-d9fc-57f9-9688-c5c7b0183489/"/>
+      <tstamps>b3c2d456-9898-5e15-8fa4-6d55aed20528</tstamps>
+    </comp>
+    <comp ref="TP1">
+      <value>VIN_RAW</value>
+      <footprint>TestPoint:TestPoint_Keystone_5000-5004_Miniature</footprint>
+      <datasheet>https://www.keyelco.com/userAssets/file/M65p55.pdf</datasheet>
+      <description>test point</description>
+      <fields>
+        <field name="Manufacturer">Keystone</field>
+        <field name="MPN">5000</field>
+        <field name="Spec">THT miniature test loop, red</field>
+        <field name="Footprint">TestPoint:TestPoint_Keystone_5000-5004_Miniature</field>
+        <field name="Datasheet">https://www.keyelco.com/userAssets/file/M65p55.pdf</field>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Manufacturer" value="Keystone"/>
+      <property name="MPN" value="5000"/>
+      <property name="Spec" value="THT miniature test loop, red"/>
+      <property name="Sheetname" value="POWER_INPUT_PROTECTION"/>
+      <property name="Sheetfile" value="Schematic/01_POWER_INPUT_PROTECTION.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/POWER_INPUT_PROTECTION/" tstamps="/785f3404-d9fc-57f9-9688-c5c7b0183489/"/>
+      <tstamps>ca5a8aa8-5631-5a4f-9d41-3bf5a2d11a03</tstamps>
+    </comp>
+    <comp ref="TP2">
+      <value>+VRADIO</value>
+      <footprint>TestPoint:TestPoint_Keystone_5000-5004_Miniature</footprint>
+      <datasheet>https://www.keyelco.com/userAssets/file/M65p55.pdf</datasheet>
+      <description>test point</description>
+      <fields>
+        <field name="Manufacturer">Keystone</field>
+        <field name="MPN">5000</field>
+        <field name="Spec">THT miniature test loop, red</field>
+        <field name="Footprint">TestPoint:TestPoint_Keystone_5000-5004_Miniature</field>
+        <field name="Datasheet">https://www.keyelco.com/userAssets/file/M65p55.pdf</field>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Manufacturer" value="Keystone"/>
+      <property name="MPN" value="5000"/>
+      <property name="Spec" value="THT miniature test loop, red"/>
+      <property name="Sheetname" value="POWER_INPUT_PROTECTION"/>
+      <property name="Sheetfile" value="Schematic/01_POWER_INPUT_PROTECTION.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/POWER_INPUT_PROTECTION/" tstamps="/785f3404-d9fc-57f9-9688-c5c7b0183489/"/>
+      <tstamps>7e9c80a0-6bcc-5c4e-9bd1-869bb6906353</tstamps>
+    </comp>
+    <comp ref="TP3">
+      <value>GND</value>
+      <footprint>TestPoint:TestPoint_Keystone_5000-5004_Miniature</footprint>
+      <datasheet>https://www.keyelco.com/userAssets/file/M65p55.pdf</datasheet>
+      <description>test point</description>
+      <fields>
+        <field name="Manufacturer">Keystone</field>
+        <field name="MPN">5001</field>
+        <field name="Spec">THT miniature test loop, black (GND)</field>
+        <field name="Footprint">TestPoint:TestPoint_Keystone_5000-5004_Miniature</field>
+        <field name="Datasheet">https://www.keyelco.com/userAssets/file/M65p55.pdf</field>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Manufacturer" value="Keystone"/>
+      <property name="MPN" value="5001"/>
+      <property name="Spec" value="THT miniature test loop, black (GND)"/>
+      <property name="Sheetname" value="POWER_INPUT_PROTECTION"/>
+      <property name="Sheetfile" value="Schematic/01_POWER_INPUT_PROTECTION.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/POWER_INPUT_PROTECTION/" tstamps="/785f3404-d9fc-57f9-9688-c5c7b0183489/"/>
+      <tstamps>900dba76-e9a5-5707-a78c-7a67e65668e1</tstamps>
+    </comp>
+    <comp ref="Z1">
+      <value>BZT52C5V6</value>
+      <footprint>Diode_SMD:D_SOD-123</footprint>
+      <datasheet>https://www.diodes.com/assets/Datasheets/ds18004.pdf</datasheet>
+      <description>500mW Zener Diode, SOD-123F</description>
+      <fields>
+        <field name="Manufacturer">Diodes Inc.</field>
+        <field name="MPN">BZT52C5V6-7-F</field>
+        <field name="Spec">Zener 5.6 V (5.2-6.0 V) 500 mW SOD-123, gate-source clamp</field>
+        <field name="Footprint">Diode_SMD:D_SOD-123</field>
+        <field name="Datasheet">https://www.diodes.com/assets/Datasheets/ds18004.pdf</field>
+        <field name="Description">500mW Zener Diode, SOD-123F</field>
+      </fields>
+      <libsource lib="Diode" part="BZT52Bxx" description="500mW Zener Diode, SOD-123F"/>
+      <property name="Manufacturer" value="Diodes Inc."/>
+      <property name="MPN" value="BZT52C5V6-7-F"/>
+      <property name="Spec" value="Zener 5.6 V (5.2-6.0 V) 500 mW SOD-123, gate-source clamp"/>
+      <property name="Sheetname" value="POWER_INPUT_PROTECTION"/>
+      <property name="Sheetfile" value="Schematic/01_POWER_INPUT_PROTECTION.kicad_sch"/>
+      <property name="ki_keywords" value="zener diode"/>
+      <property name="ki_fp_filters" value="D?SOD?123F*"/>
+      <sheetpath names="/POWER_INPUT_PROTECTION/" tstamps="/785f3404-d9fc-57f9-9688-c5c7b0183489/"/>
+      <tstamps>59bc4b04-9995-5b6c-b580-923443836d36</tstamps>
+    </comp>
+    <comp ref="C2">
+      <value>10uF</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <description>Ceramic capacitor</description>
+      <fields>
+        <field name="Spec">10uF 16V X7R 10% 1206</field>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM31CR71C106KA12L (or equivalent)</field>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Ceramic capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Spec" value="10uF 16V X7R 10% 1206"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM31CR71C106KA12L (or equivalent)"/>
+      <property name="Sheetname" value="RADIO_MODULE_INTERFACE"/>
+      <property name="Sheetfile" value="Schematic/02_RADIO_MODULE_INTERFACE.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/RADIO_MODULE_INTERFACE/" tstamps="/28bbaa4c-2264-5347-9270-ad9bb1b19730/"/>
+      <tstamps>296d6ea8-a27f-5d33-b6e6-61a5890f212c</tstamps>
+    </comp>
+    <comp ref="C3">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Ceramic capacitor</description>
+      <fields>
+        <field name="Spec">100nF 50V X7R 10% 0603</field>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM188R71H104KA93D (or equivalent)</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Ceramic capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Spec" value="100nF 50V X7R 10% 0603"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM188R71H104KA93D (or equivalent)"/>
+      <property name="Sheetname" value="RADIO_MODULE_INTERFACE"/>
+      <property name="Sheetfile" value="Schematic/02_RADIO_MODULE_INTERFACE.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/RADIO_MODULE_INTERFACE/" tstamps="/28bbaa4c-2264-5347-9270-ad9bb1b19730/"/>
+      <tstamps>c64f7c32-3bb9-5f7d-90f0-411fdb98282c</tstamps>
+    </comp>
+    <comp ref="R2">
+      <value>100</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Chip resistor</description>
+      <fields>
+        <field name="Spec">100 Ohm 1% 0603, series in module TXD (output)</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-07100RL (or equivalent)</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Chip resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Spec" value="100 Ohm 1% 0603, series in module TXD (output)"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-07100RL (or equivalent)"/>
+      <property name="Sheetname" value="RADIO_MODULE_INTERFACE"/>
+      <property name="Sheetfile" value="Schematic/02_RADIO_MODULE_INTERFACE.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/RADIO_MODULE_INTERFACE/" tstamps="/28bbaa4c-2264-5347-9270-ad9bb1b19730/"/>
+      <tstamps>36eecfd5-14ed-5309-938b-d07a83d767cf</tstamps>
+    </comp>
+    <comp ref="R3">
+      <value>100</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Chip resistor</description>
+      <fields>
+        <field name="Spec">100 Ohm 1% 0603, series in module RXD (input)</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-07100RL (or equivalent)</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Chip resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Spec" value="100 Ohm 1% 0603, series in module RXD (input)"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-07100RL (or equivalent)"/>
+      <property name="Sheetname" value="RADIO_MODULE_INTERFACE"/>
+      <property name="Sheetfile" value="Schematic/02_RADIO_MODULE_INTERFACE.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/RADIO_MODULE_INTERFACE/" tstamps="/28bbaa4c-2264-5347-9270-ad9bb1b19730/"/>
+      <tstamps>55ceb0f4-a8ce-5b13-8cac-3f2f99c54434</tstamps>
+    </comp>
+    <comp ref="U1">
+      <value>E220-900T22D</value>
+      <footprint>P07_LoRa:EBYTE_E220-900T22D</footprint>
+      <datasheet>https://www.cdebyte.com/products/E220-900T22D</datasheet>
+      <description>EBYTE E220-900T22D LoRa UART module (LLCC68), 850-930 MHz, 22 dBm max, SMA-K, 2.3/2.6-5.5 V supply, 3.3 V logic, DIP 2.54 mm</description>
+      <fields>
+        <field name="Manufacturer">EBYTE</field>
+        <field name="MPN">E220-900T22D</field>
+        <field name="Spec">LoRa UART module 850-930 MHz, set to CH18 868.125 MHz, 13 dBm; sockets Samtec SSW-107-01-G-S + SSW-103-01-G-S</field>
+        <field name="Footprint">P07_LoRa:EBYTE_E220-900T22D</field>
+        <field name="Datasheet">https://www.cdebyte.com/products/E220-900T22D</field>
+        <field name="Description">EBYTE E220-900T22D LoRa UART module (LLCC68), 850-930 MHz, 22 dBm max, SMA-K, 2.3/2.6-5.5 V supply, 3.3 V logic, DIP 2.54 mm</field>
+      </fields>
+      <libsource lib="P07_LoRa" part="E220-900T22D" description="EBYTE E220-900T22D LoRa UART module (LLCC68), 850-930 MHz, 22 dBm max, SMA-K, 2.3/2.6-5.5 V supply, 3.3 V logic, DIP 2.54 mm"/>
+      <property name="Manufacturer" value="EBYTE"/>
+      <property name="MPN" value="E220-900T22D"/>
+      <property name="Spec" value="LoRa UART module 850-930 MHz, set to CH18 868.125 MHz, 13 dBm; sockets Samtec SSW-107-01-G-S + SSW-103-01-G-S"/>
+      <property name="Sheetname" value="RADIO_MODULE_INTERFACE"/>
+      <property name="Sheetfile" value="Schematic/02_RADIO_MODULE_INTERFACE.kicad_sch"/>
+      <property name="ki_keywords" value="LoRa UART module EBYTE E220 LLCC68 868MHz"/>
+      <property name="ki_fp_filters" value="EBYTE*E220*"/>
+      <sheetpath names="/RADIO_MODULE_INTERFACE/" tstamps="/28bbaa4c-2264-5347-9270-ad9bb1b19730/"/>
+      <tstamps>947ee523-30b3-5ebe-8c53-a422671be3f2</tstamps>
+    </comp>
+    <comp ref="C4">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Ceramic capacitor</description>
+      <fields>
+        <field name="Spec">100nF 50V X7R 10% 0603</field>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM188R71H104KA93D (or equivalent)</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Ceramic capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Spec" value="100nF 50V X7R 10% 0603"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM188R71H104KA93D (or equivalent)"/>
+      <property name="Sheetname" value="OBC_UART_INTERFACE"/>
+      <property name="Sheetfile" value="Schematic/03_OBC_UART_INTERFACE.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/OBC_UART_INTERFACE/" tstamps="/762a5cf0-b9d3-5529-aeeb-06c7d57665bb/"/>
+      <tstamps>5cb44f6c-c7c6-58bb-83e9-0f9e166a65c8</tstamps>
+    </comp>
+    <comp ref="J2">
+      <value>OBC_J901</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical</footprint>
+      <datasheet>https://suddendocs.samtec.com/catalog_english/tsw_th.pdf</datasheet>
+      <description>Generic connector, double row, 02x10, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="Manufacturer">Samtec</field>
+        <field name="MPN">TSW-110-07-G-D</field>
+        <field name="Spec">2x10 2.54 mm header (bench: IDC ribbon to P06 J901); stack option SSW-110-01-G-D</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical</field>
+        <field name="Datasheet">https://suddendocs.samtec.com/catalog_english/tsw_th.pdf</field>
+        <field name="Description">Generic connector, double row, 02x10, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_02x10_Odd_Even" description="Generic connector, double row, 02x10, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Manufacturer" value="Samtec"/>
+      <property name="MPN" value="TSW-110-07-G-D"/>
+      <property name="Spec" value="2x10 2.54 mm header (bench: IDC ribbon to P06 J901); stack option SSW-110-01-G-D"/>
+      <property name="Sheetname" value="OBC_UART_INTERFACE"/>
+      <property name="Sheetfile" value="Schematic/03_OBC_UART_INTERFACE.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_2x??_*"/>
+      <sheetpath names="/OBC_UART_INTERFACE/" tstamps="/762a5cf0-b9d3-5529-aeeb-06c7d57665bb/"/>
+      <tstamps>728d7ecc-596c-5fe7-9906-4280f0a7a298</tstamps>
+    </comp>
+    <comp ref="J4">
+      <value>LINK</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical</footprint>
+      <datasheet>https://suddendocs.samtec.com/catalog_english/tsw_th.pdf</datasheet>
+      <description>Generic connector, double row, 02x03, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="Manufacturer">Samtec</field>
+        <field name="MPN">TSW-103-07-G-D</field>
+        <field name="Spec">2x3 2.54 mm link header + 3 shunts (Samtec SNT-100-BK-G)</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical</field>
+        <field name="Datasheet">https://suddendocs.samtec.com/catalog_english/tsw_th.pdf</field>
+        <field name="Description">Generic connector, double row, 02x03, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_02x03_Odd_Even" description="Generic connector, double row, 02x03, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Manufacturer" value="Samtec"/>
+      <property name="MPN" value="TSW-103-07-G-D"/>
+      <property name="Spec" value="2x3 2.54 mm link header + 3 shunts (Samtec SNT-100-BK-G)"/>
+      <property name="Sheetname" value="OBC_UART_INTERFACE"/>
+      <property name="Sheetfile" value="Schematic/03_OBC_UART_INTERFACE.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_2x??_*"/>
+      <sheetpath names="/OBC_UART_INTERFACE/" tstamps="/762a5cf0-b9d3-5529-aeeb-06c7d57665bb/"/>
+      <tstamps>9fd7aa9d-b787-5a05-bfce-d46be32a51cf</tstamps>
+    </comp>
+    <comp ref="C5">
+      <value>1uF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Ceramic capacitor</description>
+      <fields>
+        <field name="Spec">1uF 16V X7R 10% 0603</field>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM188R71C105KA12D (or equivalent)</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Ceramic capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Spec" value="1uF 16V X7R 10% 0603"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM188R71C105KA12D (or equivalent)"/>
+      <property name="Sheetname" value="MODE_CONTROL_STATUS"/>
+      <property name="Sheetfile" value="Schematic/04_MODE_CONTROL_STATUS.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/MODE_CONTROL_STATUS/" tstamps="/b8f57c9d-2cfc-550c-8d8e-f0aff77430cd/"/>
+      <tstamps>b9e3a396-b8be-5ccc-bf0b-6670996a36c1</tstamps>
+    </comp>
+    <comp ref="C6">
+      <value>100nF</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Ceramic capacitor</description>
+      <fields>
+        <field name="Spec">100nF 50V X7R 10% 0603</field>
+        <field name="Manufacturer">Murata</field>
+        <field name="MPN">GRM188R71H104KA93D (or equivalent)</field>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Ceramic capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Spec" value="100nF 50V X7R 10% 0603"/>
+      <property name="Manufacturer" value="Murata"/>
+      <property name="MPN" value="GRM188R71H104KA93D (or equivalent)"/>
+      <property name="Sheetname" value="MODE_CONTROL_STATUS"/>
+      <property name="Sheetfile" value="Schematic/04_MODE_CONTROL_STATUS.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/MODE_CONTROL_STATUS/" tstamps="/b8f57c9d-2cfc-550c-8d8e-f0aff77430cd/"/>
+      <tstamps>b42ffe7a-30f3-5365-bfed-6847a6e9ffce</tstamps>
+    </comp>
+    <comp ref="D3">
+      <value>BAT54C</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>https://www.diodes.com/assets/Datasheets/ds11005.pdf</datasheet>
+      <description>dual schottky barrier diode, common cathode</description>
+      <fields>
+        <field name="Manufacturer">Diodes Inc.</field>
+        <field name="MPN">BAT54C-7-F</field>
+        <field name="Spec">Dual Schottky common cathode SOT-23 (1 A1, 2 A2, 3 K)</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.diodes.com/assets/Datasheets/ds11005.pdf</field>
+        <field name="Description">dual schottky barrier diode, common cathode</field>
+      </fields>
+      <libsource lib="Diode" part="BAT54C" description="dual schottky barrier diode, common cathode"/>
+      <property name="Manufacturer" value="Diodes Inc."/>
+      <property name="MPN" value="BAT54C-7-F"/>
+      <property name="Spec" value="Dual Schottky common cathode SOT-23 (1 A1, 2 A2, 3 K)"/>
+      <property name="Sheetname" value="MODE_CONTROL_STATUS"/>
+      <property name="Sheetfile" value="Schematic/04_MODE_CONTROL_STATUS.kicad_sch"/>
+      <property name="ki_keywords" value="schottky diode common cathode"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/MODE_CONTROL_STATUS/" tstamps="/b8f57c9d-2cfc-550c-8d8e-f0aff77430cd/"/>
+      <tstamps>d9efb735-4ad2-5c3d-99c4-a95859ce4628</tstamps>
+    </comp>
+    <comp ref="D4">
+      <value>LED_GREEN</value>
+      <footprint>LED_SMD:LED_0805_2012Metric</footprint>
+      <datasheet>https://www.kingbrightusa.com/images/catalog/SPEC/APT2012SGC.pdf</datasheet>
+      <description>Light emitting diode</description>
+      <fields>
+        <field name="Manufacturer">Kingbright</field>
+        <field name="MPN">APT2012SGC</field>
+        <field name="Spec">Green LED 0805</field>
+        <field name="Footprint">LED_SMD:LED_0805_2012Metric</field>
+        <field name="Datasheet">https://www.kingbrightusa.com/images/catalog/SPEC/APT2012SGC.pdf</field>
+        <field name="Description">Light emitting diode</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="Manufacturer" value="Kingbright"/>
+      <property name="MPN" value="APT2012SGC"/>
+      <property name="Spec" value="Green LED 0805"/>
+      <property name="Sheetname" value="MODE_CONTROL_STATUS"/>
+      <property name="Sheetfile" value="Schematic/04_MODE_CONTROL_STATUS.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/MODE_CONTROL_STATUS/" tstamps="/b8f57c9d-2cfc-550c-8d8e-f0aff77430cd/"/>
+      <tstamps>fe63e2ad-a5c7-5aad-80f0-d99472bf04f1</tstamps>
+    </comp>
+    <comp ref="JP1">
+      <value>M0_SEL</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <datasheet>https://suddendocs.samtec.com/catalog_english/tsw_th.pdf</datasheet>
+      <description>Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="Manufacturer">Samtec</field>
+        <field name="MPN">TSW-103-07-G-S</field>
+        <field name="Spec">1x3 header: 1-2 OBC GPIO1, 2-3 forced HIGH, open = LOW</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet">https://suddendocs.samtec.com/catalog_english/tsw_th.pdf</field>
+        <field name="Description">Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x03" description="Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Manufacturer" value="Samtec"/>
+      <property name="MPN" value="TSW-103-07-G-S"/>
+      <property name="Spec" value="1x3 header: 1-2 OBC GPIO1, 2-3 forced HIGH, open = LOW"/>
+      <property name="Sheetname" value="MODE_CONTROL_STATUS"/>
+      <property name="Sheetfile" value="Schematic/04_MODE_CONTROL_STATUS.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/MODE_CONTROL_STATUS/" tstamps="/b8f57c9d-2cfc-550c-8d8e-f0aff77430cd/"/>
+      <tstamps>fab24e64-c87a-5702-9c48-a26a5cb8c30a</tstamps>
+    </comp>
+    <comp ref="JP2">
+      <value>M1_SEL</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</footprint>
+      <datasheet>https://suddendocs.samtec.com/catalog_english/tsw_th.pdf</datasheet>
+      <description>Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="Manufacturer">Samtec</field>
+        <field name="MPN">TSW-103-07-G-S</field>
+        <field name="Spec">1x3 header: 1-2 OBC GPIO2, 2-3 forced HIGH, open = LOW</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x03_P2.54mm_Vertical</field>
+        <field name="Datasheet">https://suddendocs.samtec.com/catalog_english/tsw_th.pdf</field>
+        <field name="Description">Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x03" description="Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Manufacturer" value="Samtec"/>
+      <property name="MPN" value="TSW-103-07-G-S"/>
+      <property name="Spec" value="1x3 header: 1-2 OBC GPIO2, 2-3 forced HIGH, open = LOW"/>
+      <property name="Sheetname" value="MODE_CONTROL_STATUS"/>
+      <property name="Sheetfile" value="Schematic/04_MODE_CONTROL_STATUS.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/MODE_CONTROL_STATUS/" tstamps="/b8f57c9d-2cfc-550c-8d8e-f0aff77430cd/"/>
+      <tstamps>d0d4c29e-779c-5ae9-b02a-4a1802262aa0</tstamps>
+    </comp>
+    <comp ref="R4">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Chip resistor</description>
+      <fields>
+        <field name="Spec">4.7 kOhm 1% 0603, M0 pull-down (ED-04)</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-074K7L (or equivalent)</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Chip resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Spec" value="4.7 kOhm 1% 0603, M0 pull-down (ED-04)"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-074K7L (or equivalent)"/>
+      <property name="Sheetname" value="MODE_CONTROL_STATUS"/>
+      <property name="Sheetfile" value="Schematic/04_MODE_CONTROL_STATUS.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/MODE_CONTROL_STATUS/" tstamps="/b8f57c9d-2cfc-550c-8d8e-f0aff77430cd/"/>
+      <tstamps>860f27e6-bcd0-5401-b5ba-9d976cac9639</tstamps>
+    </comp>
+    <comp ref="R5">
+      <value>4.7k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Chip resistor</description>
+      <fields>
+        <field name="Spec">4.7 kOhm 1% 0603, M1 pull-down (ED-04)</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-074K7L (or equivalent)</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Chip resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Spec" value="4.7 kOhm 1% 0603, M1 pull-down (ED-04)"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-074K7L (or equivalent)"/>
+      <property name="Sheetname" value="MODE_CONTROL_STATUS"/>
+      <property name="Sheetfile" value="Schematic/04_MODE_CONTROL_STATUS.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/MODE_CONTROL_STATUS/" tstamps="/b8f57c9d-2cfc-550c-8d8e-f0aff77430cd/"/>
+      <tstamps>7d2fdc91-868f-557b-b4dd-7955b68fe396</tstamps>
+    </comp>
+    <comp ref="R6">
+      <value>330</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Chip resistor</description>
+      <fields>
+        <field name="Spec">330 1% 0.1W thick film 0603</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-07330RL (or equivalent)</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Chip resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Spec" value="330 1% 0.1W thick film 0603"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-07330RL (or equivalent)"/>
+      <property name="Sheetname" value="MODE_CONTROL_STATUS"/>
+      <property name="Sheetfile" value="Schematic/04_MODE_CONTROL_STATUS.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/MODE_CONTROL_STATUS/" tstamps="/b8f57c9d-2cfc-550c-8d8e-f0aff77430cd/"/>
+      <tstamps>d8870447-28cc-5dcd-811a-f6e8869f1e1d</tstamps>
+    </comp>
+    <comp ref="R8">
+      <value>100k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Chip resistor</description>
+      <fields>
+        <field name="Spec">100 kOhm 1% 0603, AUX idle pull-up (may be DNP)</field>
+        <field name="Manufacturer">Yageo</field>
+        <field name="MPN">RC0603FR-07100KL (or equivalent)</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Chip resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Spec" value="100 kOhm 1% 0603, AUX idle pull-up (may be DNP)"/>
+      <property name="Manufacturer" value="Yageo"/>
+      <property name="MPN" value="RC0603FR-07100KL (or equivalent)"/>
+      <property name="Sheetname" value="MODE_CONTROL_STATUS"/>
+      <property name="Sheetfile" value="Schematic/04_MODE_CONTROL_STATUS.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/MODE_CONTROL_STATUS/" tstamps="/b8f57c9d-2cfc-550c-8d8e-f0aff77430cd/"/>
+      <tstamps>e69747ca-8854-59eb-8809-fcfccaf0ca1b</tstamps>
+    </comp>
+    <comp ref="U2">
+      <value>SN74LVC1G04DBVR</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23-5</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/sn74lvc1g04.pdf</datasheet>
+      <description>Single NOT Gate, Low-Voltage CMOS</description>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">SN74LVC1G04DBVR</field>
+        <field name="Spec">Single inverter 1.65-5.5 V, Ioff, SOT-23-5 (1 NC 2 A 3 GND 4 Y 5 VCC)</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23-5</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/sn74lvc1g04.pdf</field>
+        <field name="Description">Single NOT Gate, Low-Voltage CMOS</field>
+      </fields>
+      <libsource lib="74xGxx" part="74LVC1G04" description="Single NOT Gate, Low-Voltage CMOS"/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="SN74LVC1G04DBVR"/>
+      <property name="Spec" value="Single inverter 1.65-5.5 V, Ioff, SOT-23-5 (1 NC 2 A 3 GND 4 Y 5 VCC)"/>
+      <property name="Sheetname" value="MODE_CONTROL_STATUS"/>
+      <property name="Sheetfile" value="Schematic/04_MODE_CONTROL_STATUS.kicad_sch"/>
+      <property name="ki_keywords" value="Single Gate NOT LVC CMOS"/>
+      <property name="ki_fp_filters" value="SOT?23* Texas?R-PDSO-G5?DCK* Texas?R-PDSO-N5?DRL* Texas?X2SON*0.8x0.8mm*P0.48mm*"/>
+      <sheetpath names="/MODE_CONTROL_STATUS/" tstamps="/b8f57c9d-2cfc-550c-8d8e-f0aff77430cd/"/>
+      <tstamps>cd4d6acb-8216-5743-81d0-7fdc5f15159d</tstamps>
+    </comp>
+    <comp ref="H1">
+      <value>M3</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <datasheet>~</datasheet>
+      <description>Mounting Hole without connection</description>
+      <fields>
+        <field name="Manufacturer">-</field>
+        <field name="MPN">-</field>
+        <field name="Spec">M3 clearance hole, NPTH 3.2 mm, at the Project 06 positions</field>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Mounting Hole without connection</field>
+      </fields>
+      <libsource lib="Mechanical" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="Manufacturer" value="-"/>
+      <property name="MPN" value="-"/>
+      <property name="Spec" value="M3 clearance hole, NPTH 3.2 mm, at the Project 06 positions"/>
+      <property name="Sheetname" value="TEST_AND_DEBUG"/>
+      <property name="Sheetfile" value="Schematic/06_TEST_AND_DEBUG.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/TEST_AND_DEBUG/" tstamps="/d91cac25-b066-5eb8-8455-6a30dc825b28/"/>
+      <tstamps>2adc4676-4167-5821-914e-098aba3ff290</tstamps>
+    </comp>
+    <comp ref="H2">
+      <value>M3</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <datasheet>~</datasheet>
+      <description>Mounting Hole without connection</description>
+      <fields>
+        <field name="Manufacturer">-</field>
+        <field name="MPN">-</field>
+        <field name="Spec">M3 clearance hole, NPTH 3.2 mm, at the Project 06 positions</field>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Mounting Hole without connection</field>
+      </fields>
+      <libsource lib="Mechanical" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="Manufacturer" value="-"/>
+      <property name="MPN" value="-"/>
+      <property name="Spec" value="M3 clearance hole, NPTH 3.2 mm, at the Project 06 positions"/>
+      <property name="Sheetname" value="TEST_AND_DEBUG"/>
+      <property name="Sheetfile" value="Schematic/06_TEST_AND_DEBUG.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/TEST_AND_DEBUG/" tstamps="/d91cac25-b066-5eb8-8455-6a30dc825b28/"/>
+      <tstamps>c2b215ba-104e-52c9-a3ee-8c1a905c0bbb</tstamps>
+    </comp>
+    <comp ref="H3">
+      <value>M3</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <datasheet>~</datasheet>
+      <description>Mounting Hole without connection</description>
+      <fields>
+        <field name="Manufacturer">-</field>
+        <field name="MPN">-</field>
+        <field name="Spec">M3 clearance hole, NPTH 3.2 mm, at the Project 06 positions</field>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Mounting Hole without connection</field>
+      </fields>
+      <libsource lib="Mechanical" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="Manufacturer" value="-"/>
+      <property name="MPN" value="-"/>
+      <property name="Spec" value="M3 clearance hole, NPTH 3.2 mm, at the Project 06 positions"/>
+      <property name="Sheetname" value="TEST_AND_DEBUG"/>
+      <property name="Sheetfile" value="Schematic/06_TEST_AND_DEBUG.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/TEST_AND_DEBUG/" tstamps="/d91cac25-b066-5eb8-8455-6a30dc825b28/"/>
+      <tstamps>a0c09332-fc59-5644-98ae-4d9f5decbe64</tstamps>
+    </comp>
+    <comp ref="H4">
+      <value>M3</value>
+      <footprint>MountingHole:MountingHole_3.2mm_M3</footprint>
+      <datasheet>~</datasheet>
+      <description>Mounting Hole without connection</description>
+      <fields>
+        <field name="Manufacturer">-</field>
+        <field name="MPN">-</field>
+        <field name="Spec">M3 clearance hole, NPTH 3.2 mm, at the Project 06 positions</field>
+        <field name="Footprint">MountingHole:MountingHole_3.2mm_M3</field>
+        <field name="Datasheet">~</field>
+        <field name="Description">Mounting Hole without connection</field>
+      </fields>
+      <libsource lib="Mechanical" part="MountingHole" description="Mounting Hole without connection"/>
+      <property name="Manufacturer" value="-"/>
+      <property name="MPN" value="-"/>
+      <property name="Spec" value="M3 clearance hole, NPTH 3.2 mm, at the Project 06 positions"/>
+      <property name="Sheetname" value="TEST_AND_DEBUG"/>
+      <property name="Sheetfile" value="Schematic/06_TEST_AND_DEBUG.kicad_sch"/>
+      <property name="exclude_from_bom"/>
+      <property name="ki_keywords" value="mounting hole"/>
+      <property name="ki_fp_filters" value="MountingHole*"/>
+      <sheetpath names="/TEST_AND_DEBUG/" tstamps="/d91cac25-b066-5eb8-8455-6a30dc825b28/"/>
+      <tstamps>271ce3ee-7130-5123-a5bb-ca9a49f72ef1</tstamps>
+    </comp>
+    <comp ref="J3">
+      <value>SERVICE</value>
+      <footprint>Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical</footprint>
+      <datasheet>https://suddendocs.samtec.com/catalog_english/tsw_th.pdf</datasheet>
+      <description>Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <fields>
+        <field name="Manufacturer">Samtec</field>
+        <field name="MPN">TSW-107-07-G-S</field>
+        <field name="Spec">1x7 2.54 mm service header</field>
+        <field name="Footprint">Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical</field>
+        <field name="Datasheet">https://suddendocs.samtec.com/catalog_english/tsw_th.pdf</field>
+        <field name="Description">Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x07" description="Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="Manufacturer" value="Samtec"/>
+      <property name="MPN" value="TSW-107-07-G-S"/>
+      <property name="Spec" value="1x7 2.54 mm service header"/>
+      <property name="Sheetname" value="TEST_AND_DEBUG"/>
+      <property name="Sheetfile" value="Schematic/06_TEST_AND_DEBUG.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/TEST_AND_DEBUG/" tstamps="/d91cac25-b066-5eb8-8455-6a30dc825b28/"/>
+      <tstamps>8d5cb678-83f4-5ce3-9a83-b72c58728959</tstamps>
+    </comp>
+    <comp ref="TP4">
+      <value>RADIO_TXD</value>
+      <footprint>TestPoint:TestPoint_Keystone_5000-5004_Miniature</footprint>
+      <datasheet>https://www.keyelco.com/userAssets/file/M65p55.pdf</datasheet>
+      <description>test point</description>
+      <fields>
+        <field name="Manufacturer">Keystone</field>
+        <field name="MPN">5000</field>
+        <field name="Spec">THT miniature test loop, red</field>
+        <field name="Footprint">TestPoint:TestPoint_Keystone_5000-5004_Miniature</field>
+        <field name="Datasheet">https://www.keyelco.com/userAssets/file/M65p55.pdf</field>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Manufacturer" value="Keystone"/>
+      <property name="MPN" value="5000"/>
+      <property name="Spec" value="THT miniature test loop, red"/>
+      <property name="Sheetname" value="TEST_AND_DEBUG"/>
+      <property name="Sheetfile" value="Schematic/06_TEST_AND_DEBUG.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/TEST_AND_DEBUG/" tstamps="/d91cac25-b066-5eb8-8455-6a30dc825b28/"/>
+      <tstamps>96821189-ba2f-5a42-b957-b4e32fc90803</tstamps>
+    </comp>
+    <comp ref="TP5">
+      <value>RADIO_RXD</value>
+      <footprint>TestPoint:TestPoint_Keystone_5000-5004_Miniature</footprint>
+      <datasheet>https://www.keyelco.com/userAssets/file/M65p55.pdf</datasheet>
+      <description>test point</description>
+      <fields>
+        <field name="Manufacturer">Keystone</field>
+        <field name="MPN">5000</field>
+        <field name="Spec">THT miniature test loop, red</field>
+        <field name="Footprint">TestPoint:TestPoint_Keystone_5000-5004_Miniature</field>
+        <field name="Datasheet">https://www.keyelco.com/userAssets/file/M65p55.pdf</field>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Manufacturer" value="Keystone"/>
+      <property name="MPN" value="5000"/>
+      <property name="Spec" value="THT miniature test loop, red"/>
+      <property name="Sheetname" value="TEST_AND_DEBUG"/>
+      <property name="Sheetfile" value="Schematic/06_TEST_AND_DEBUG.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/TEST_AND_DEBUG/" tstamps="/d91cac25-b066-5eb8-8455-6a30dc825b28/"/>
+      <tstamps>0045ebe9-8308-511e-9ab4-eab40a9bb81b</tstamps>
+    </comp>
+    <comp ref="TP6">
+      <value>RADIO_AUX</value>
+      <footprint>TestPoint:TestPoint_Keystone_5000-5004_Miniature</footprint>
+      <datasheet>https://www.keyelco.com/userAssets/file/M65p55.pdf</datasheet>
+      <description>test point</description>
+      <fields>
+        <field name="Manufacturer">Keystone</field>
+        <field name="MPN">5000</field>
+        <field name="Spec">THT miniature test loop, red</field>
+        <field name="Footprint">TestPoint:TestPoint_Keystone_5000-5004_Miniature</field>
+        <field name="Datasheet">https://www.keyelco.com/userAssets/file/M65p55.pdf</field>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Manufacturer" value="Keystone"/>
+      <property name="MPN" value="5000"/>
+      <property name="Spec" value="THT miniature test loop, red"/>
+      <property name="Sheetname" value="TEST_AND_DEBUG"/>
+      <property name="Sheetfile" value="Schematic/06_TEST_AND_DEBUG.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/TEST_AND_DEBUG/" tstamps="/d91cac25-b066-5eb8-8455-6a30dc825b28/"/>
+      <tstamps>ccaa3758-5ab5-56d0-b732-9df8e6c313d3</tstamps>
+    </comp>
+    <comp ref="TP7">
+      <value>RADIO_M0</value>
+      <footprint>TestPoint:TestPoint_Keystone_5000-5004_Miniature</footprint>
+      <datasheet>https://www.keyelco.com/userAssets/file/M65p55.pdf</datasheet>
+      <description>test point</description>
+      <fields>
+        <field name="Manufacturer">Keystone</field>
+        <field name="MPN">5000</field>
+        <field name="Spec">THT miniature test loop, red</field>
+        <field name="Footprint">TestPoint:TestPoint_Keystone_5000-5004_Miniature</field>
+        <field name="Datasheet">https://www.keyelco.com/userAssets/file/M65p55.pdf</field>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Manufacturer" value="Keystone"/>
+      <property name="MPN" value="5000"/>
+      <property name="Spec" value="THT miniature test loop, red"/>
+      <property name="Sheetname" value="TEST_AND_DEBUG"/>
+      <property name="Sheetfile" value="Schematic/06_TEST_AND_DEBUG.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/TEST_AND_DEBUG/" tstamps="/d91cac25-b066-5eb8-8455-6a30dc825b28/"/>
+      <tstamps>3f6396e4-1619-5cac-b03f-662b4b307f79</tstamps>
+    </comp>
+    <comp ref="TP8">
+      <value>RADIO_M1</value>
+      <footprint>TestPoint:TestPoint_Keystone_5000-5004_Miniature</footprint>
+      <datasheet>https://www.keyelco.com/userAssets/file/M65p55.pdf</datasheet>
+      <description>test point</description>
+      <fields>
+        <field name="Manufacturer">Keystone</field>
+        <field name="MPN">5000</field>
+        <field name="Spec">THT miniature test loop, red</field>
+        <field name="Footprint">TestPoint:TestPoint_Keystone_5000-5004_Miniature</field>
+        <field name="Datasheet">https://www.keyelco.com/userAssets/file/M65p55.pdf</field>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Manufacturer" value="Keystone"/>
+      <property name="MPN" value="5000"/>
+      <property name="Spec" value="THT miniature test loop, red"/>
+      <property name="Sheetname" value="TEST_AND_DEBUG"/>
+      <property name="Sheetfile" value="Schematic/06_TEST_AND_DEBUG.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/TEST_AND_DEBUG/" tstamps="/d91cac25-b066-5eb8-8455-6a30dc825b28/"/>
+      <tstamps>b519aa87-0e90-56a1-ab5a-39636a28de8b</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="74xGxx" part="74LVC1G04">
+      <description>Single NOT Gate, Low-Voltage CMOS</description>
+      <docs>https://www.ti.com/lit/ds/symlink/sn74lvc1g04.pdf</docs>
+      <footprints>
+        <fp>SOT?23*</fp>
+        <fp>Texas?R-PDSO-G5?DCK*</fp>
+        <fp>Texas?R-PDSO-N5?DRL*</fp>
+        <fp>Texas?X2SON*0.8x0.8mm*P0.48mm*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">74LVC1G04</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/sn74lvc1g04.pdf</field>
+        <field name="Description">Single NOT Gate, Low-Voltage CMOS</field>
+      </fields>
+      <pins>
+        <pin num="1" name="NC" type="no_connect"/>
+        <pin num="2" name="" type="input"/>
+        <pin num="3" name="GND" type="power_in"/>
+        <pin num="4" name="" type="output"/>
+        <pin num="5" name="VCC" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector" part="TestPoint">
+      <description>test point</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Pin*</fp>
+        <fp>Test*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">TestPoint</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">test point</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x02">
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x02</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x03">
+      <description>Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x03</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x07">
+      <description>Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x07</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+        <pin num="5" name="Pin_5" type="passive"/>
+        <pin num="6" name="Pin_6" type="passive"/>
+        <pin num="7" name="Pin_7" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_02x03_Odd_Even">
+      <description>Generic connector, double row, 02x03, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_2x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_02x03_Odd_Even</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Generic connector, double row, 02x03, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+        <pin num="5" name="Pin_5" type="passive"/>
+        <pin num="6" name="Pin_6" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_02x10_Odd_Even">
+      <description>Generic connector, double row, 02x10, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_2x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_02x10_Odd_Even</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Generic connector, double row, 02x10, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+        <pin num="3" name="Pin_3" type="passive"/>
+        <pin num="4" name="Pin_4" type="passive"/>
+        <pin num="5" name="Pin_5" type="passive"/>
+        <pin num="6" name="Pin_6" type="passive"/>
+        <pin num="7" name="Pin_7" type="passive"/>
+        <pin num="8" name="Pin_8" type="passive"/>
+        <pin num="9" name="Pin_9" type="passive"/>
+        <pin num="10" name="Pin_10" type="passive"/>
+        <pin num="11" name="Pin_11" type="passive"/>
+        <pin num="12" name="Pin_12" type="passive"/>
+        <pin num="13" name="Pin_13" type="passive"/>
+        <pin num="14" name="Pin_14" type="passive"/>
+        <pin num="15" name="Pin_15" type="passive"/>
+        <pin num="16" name="Pin_16" type="passive"/>
+        <pin num="17" name="Pin_17" type="passive"/>
+        <pin num="18" name="Pin_18" type="passive"/>
+        <pin num="19" name="Pin_19" type="passive"/>
+        <pin num="20" name="Pin_20" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="LED">
+      <description>Light emitting diode</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>LED*</fp>
+        <fp>LED_SMD:*</fp>
+        <fp>LED_THT:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Light emitting diode</field>
+        <field name="Sim.Pins">1=K 2=A</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="Polyfuse">
+      <description>Resettable fuse, polymeric positive temperature coefficient</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>*polyfuse*</fp>
+        <fp>*PTC*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Polyfuse</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Resettable fuse, polymeric positive temperature coefficient</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Diode" part="BAT54C">
+      <description>dual schottky barrier diode, common cathode</description>
+      <docs>http://www.diodes.com/_files/datasheets/ds11005.pdf</docs>
+      <footprints>
+        <fp>SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">BAT54C</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">http://www.diodes.com/_files/datasheets/ds11005.pdf</field>
+        <field name="Description">dual schottky barrier diode, common cathode</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+        <pin num="3" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Diode" part="BZT52Bxx">
+      <description>500mW Zener Diode, SOD-123F</description>
+      <docs>https://diotec.com/tl_files/diotec/files/pdf/datasheets/bzt52b2v4.pdf</docs>
+      <footprints>
+        <fp>D?SOD?123F*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">BZT52Bxx</field>
+        <field name="Footprint">Diode_SMD:D_SOD-123F</field>
+        <field name="Datasheet">https://diotec.com/tl_files/diotec/files/pdf/datasheets/bzt52b2v4.pdf</field>
+        <field name="Description">500mW Zener Diode, SOD-123F</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Diode" part="SMAJ6.0A">
+      <description>400W unidirectional Transient Voltage Suppressor, 6.0Vr, SMA(DO-214AC)</description>
+      <docs>https://www.littelfuse.com/media?resourcetype=datasheets&amp;itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&amp;filename=smaj-datasheet</docs>
+      <footprints>
+        <fp>D*SMA*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">SMAJ6.0A</field>
+        <field name="Footprint">Diode_SMD:D_SMA</field>
+        <field name="Datasheet">https://www.littelfuse.com/media?resourcetype=datasheets&amp;itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&amp;filename=smaj-datasheet</field>
+        <field name="Description">400W unidirectional Transient Voltage Suppressor, 6.0Vr, SMA(DO-214AC)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A1" type="passive"/>
+        <pin num="2" name="A2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Mechanical" part="MountingHole">
+      <description>Mounting Hole without connection</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>MountingHole*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">H</field>
+        <field name="Value">MountingHole</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Mounting Hole without connection</field>
+      </fields>
+    </libpart>
+    <libpart lib="P07_LoRa" part="E220-900T22D">
+      <description>EBYTE E220-900T22D LoRa UART module (LLCC68), 850-930 MHz, 22 dBm max, SMA-K, 2.3/2.6-5.5 V supply, 3.3 V logic, DIP 2.54 mm</description>
+      <docs>https://www.cdebyte.com/products/E220-900T22D</docs>
+      <footprints>
+        <fp>EBYTE*E220*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">E220-900T22D</field>
+        <field name="Footprint">P07_LoRa:EBYTE_E220-900T22D</field>
+        <field name="Datasheet">https://www.cdebyte.com/products/E220-900T22D</field>
+        <field name="Description">EBYTE E220-900T22D LoRa UART module (LLCC68), 850-930 MHz, 22 dBm max, SMA-K, 2.3/2.6-5.5 V supply, 3.3 V logic, DIP 2.54 mm</field>
+      </fields>
+      <pins>
+        <pin num="1" name="M0" type="input"/>
+        <pin num="2" name="M1" type="input"/>
+        <pin num="3" name="RXD" type="input"/>
+        <pin num="4" name="TXD" type="output"/>
+        <pin num="5" name="AUX" type="output"/>
+        <pin num="6" name="VCC" type="power_in"/>
+        <pin num="7" name="GND" type="power_in"/>
+        <pin num="8" name="FIX8" type="passive"/>
+        <pin num="9" name="FIX9" type="passive"/>
+        <pin num="10" name="FIX10" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Transistor_FET" part="DMG2301L">
+      <description>-3A Id, -20V Vds, P-Channel MOSFET, SOT-23</description>
+      <docs>https://www.diodes.com/assets/Datasheets/DMG2301L.pdf</docs>
+      <footprints>
+        <fp>SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">DMG2301L</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.diodes.com/assets/Datasheets/DMG2301L.pdf</field>
+        <field name="Description">-3A Id, -20V Vds, P-Channel MOSFET, SOT-23</field>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="74xGxx">
+      <uri>C:\Program Files\KiCad\9.0\share\kicad\symbols\/74xGxx.kicad_sym</uri>
+    </library>
+    <library logical="Connector">
+      <uri>C:\Program Files\KiCad\9.0\share\kicad\symbols\/Connector.kicad_sym</uri>
+    </library>
+    <library logical="Connector_Generic">
+      <uri>C:\Program Files\KiCad\9.0\share\kicad\symbols\/Connector_Generic.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>C:\Program Files\KiCad\9.0\share\kicad\symbols\/Device.kicad_sym</uri>
+    </library>
+    <library logical="Diode">
+      <uri>C:\Program Files\KiCad\9.0\share\kicad\symbols\/Diode.kicad_sym</uri>
+    </library>
+    <library logical="Mechanical">
+      <uri>C:\Program Files\KiCad\9.0\share\kicad\symbols\/Mechanical.kicad_sym</uri>
+    </library>
+    <library logical="P07_LoRa">
+      <uri><workspace>/CubeSat_LoRa_Telemetry_Interface_Board\01_KiCad_Project/Libraries/Symbols/P07_LoRa.kicad_sym</uri>
+    </library>
+    <library logical="Transistor_FET">
+      <uri>C:\Program Files\KiCad\9.0\share\kicad\symbols\/Transistor_FET.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="+3V3_OBC" class="Default">
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="D3" pin="1" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="Pin_2" pintype="passive"/>
+    </net>
+    <net code="2" name="+VRADIO" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="S" pintype="passive"/>
+      <node ref="R7" pin="1" pintype="passive"/>
+      <node ref="TP2" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="6" pinfunction="VCC" pintype="power_in"/>
+      <node ref="Z1" pin="1" pinfunction="K" pintype="passive"/>
+    </net>
+    <net code="3" name="/3V3_EXT" class="Default">
+      <node ref="D3" pin="2" pintype="passive"/>
+      <node ref="J3" pin="7" pinfunction="Pin_7" pintype="passive"/>
+    </net>
+    <net code="4" name="/MODE_CONTROL_STATUS/ACT_DRV" class="Default">
+      <node ref="R6" pin="1" pintype="passive"/>
+      <node ref="U2" pin="4" pintype="output"/>
+    </net>
+    <net code="5" name="/MODE_CONTROL_STATUS/LED_ACT_A" class="Default">
+      <node ref="D4" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="R6" pin="2" pintype="passive"/>
+    </net>
+    <net code="6" name="/OBC_GPIO1" class="Default">
+      <node ref="J2" pin="11" pinfunction="Pin_11" pintype="passive"/>
+      <node ref="JP1" pin="1" pinfunction="Pin_1" pintype="passive"/>
+    </net>
+    <net code="7" name="/OBC_GPIO2" class="Default">
+      <node ref="J2" pin="12" pinfunction="Pin_12" pintype="passive"/>
+      <node ref="JP2" pin="1" pinfunction="Pin_1" pintype="passive"/>
+    </net>
+    <net code="8" name="/OBC_UART_INTERFACE/OBC_GPIO3" class="Default">
+      <node ref="J2" pin="13" pinfunction="Pin_13" pintype="passive"/>
+      <node ref="J4" pin="5" pinfunction="Pin_5" pintype="passive"/>
+    </net>
+    <net code="9" name="/OBC_UART_INTERFACE/OBC_UART_RX" class="Default">
+      <node ref="J2" pin="6" pinfunction="Pin_6" pintype="passive"/>
+      <node ref="J4" pin="3" pinfunction="Pin_3" pintype="passive"/>
+    </net>
+    <net code="10" name="/OBC_UART_INTERFACE/OBC_UART_TX" class="Default">
+      <node ref="J2" pin="5" pinfunction="Pin_5" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="Pin_1" pintype="passive"/>
+    </net>
+    <net code="11" name="/POWER_INPUT_PROTECTION/LED_PWR_A" class="Default">
+      <node ref="D2" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="R7" pin="2" pintype="passive"/>
+    </net>
+    <net code="12" name="/POWER_INPUT_PROTECTION/Q1_GATE" class="Default">
+      <node ref="Q1" pin="1" pinfunction="G" pintype="input"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+      <node ref="Z1" pin="2" pinfunction="A" pintype="passive"/>
+    </net>
+    <net code="13" name="/POWER_INPUT_PROTECTION/VIN_FUSED" class="Default">
+      <node ref="D1" pin="1" pinfunction="A1" pintype="passive"/>
+      <node ref="F1" pin="2" pintype="passive"/>
+      <node ref="Q1" pin="3" pinfunction="D" pintype="passive"/>
+    </net>
+    <net code="14" name="/POWER_INPUT_PROTECTION/VIN_RAW" class="Default">
+      <node ref="F1" pin="1" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="TP1" pin="1" pinfunction="1" pintype="passive"/>
+    </net>
+    <net code="15" name="/RADIO_AUX" class="Default">
+      <node ref="J3" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="J4" pin="6" pinfunction="Pin_6" pintype="passive"/>
+      <node ref="R8" pin="2" pintype="passive"/>
+      <node ref="TP6" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="5" pinfunction="AUX" pintype="output"/>
+      <node ref="U2" pin="2" pintype="input"/>
+    </net>
+    <net code="16" name="/RADIO_M0" class="Default">
+      <node ref="J3" pin="5" pinfunction="Pin_5" pintype="passive"/>
+      <node ref="JP1" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="R4" pin="1" pintype="passive"/>
+      <node ref="TP7" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="M0" pintype="input"/>
+    </net>
+    <net code="17" name="/RADIO_M1" class="Default">
+      <node ref="J3" pin="6" pinfunction="Pin_6" pintype="passive"/>
+      <node ref="JP2" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="R5" pin="1" pintype="passive"/>
+      <node ref="TP8" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="M1" pintype="input"/>
+    </net>
+    <net code="18" name="/RADIO_MODULE_INTERFACE/U1_RXD" class="Default">
+      <node ref="R3" pin="2" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="RXD" pintype="input"/>
+    </net>
+    <net code="19" name="/RADIO_MODULE_INTERFACE/U1_TXD" class="Default">
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="U1" pin="4" pinfunction="TXD" pintype="output"/>
+    </net>
+    <net code="20" name="/RADIO_RXD" class="Default">
+      <node ref="J3" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="J4" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="TP5" pin="1" pinfunction="1" pintype="passive"/>
+    </net>
+    <net code="21" name="/RADIO_TXD" class="Default">
+      <node ref="J3" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J4" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+      <node ref="TP4" pin="1" pinfunction="1" pintype="passive"/>
+    </net>
+    <net code="22" name="GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="D1" pin="2" pinfunction="A2" pintype="passive"/>
+      <node ref="D2" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="D4" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J2" pin="14" pinfunction="Pin_14" pintype="passive"/>
+      <node ref="J2" pin="15" pinfunction="Pin_15" pintype="passive"/>
+      <node ref="J2" pin="16" pinfunction="Pin_16" pintype="passive"/>
+      <node ref="J2" pin="19" pinfunction="Pin_19" pintype="passive"/>
+      <node ref="J2" pin="20" pinfunction="Pin_20" pintype="passive"/>
+      <node ref="J2" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="J2" pin="4" pinfunction="Pin_4" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="R4" pin="2" pintype="passive"/>
+      <node ref="R5" pin="2" pintype="passive"/>
+      <node ref="TP3" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="7" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="3" pinfunction="GND" pintype="power_in"/>
+    </net>
+    <net code="23" name="LOGIC_3V3" class="Default">
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="D3" pin="3" pintype="passive"/>
+      <node ref="JP1" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="JP2" pin="3" pinfunction="Pin_3" pintype="passive"/>
+      <node ref="R8" pin="1" pintype="passive"/>
+      <node ref="U2" pin="5" pinfunction="VCC" pintype="power_in"/>
+    </net>
+    <net code="24" name="unconnected-(J2-Pin_7-Pad7)" class="Default">
+      <node ref="J2" pin="7" pinfunction="Pin_7" pintype="passive+no_connect"/>
+    </net>
+    <net code="25" name="unconnected-(J2-Pin_8-Pad8)" class="Default">
+      <node ref="J2" pin="8" pinfunction="Pin_8" pintype="passive+no_connect"/>
+    </net>
+    <net code="26" name="unconnected-(J2-Pin_9-Pad9)" class="Default">
+      <node ref="J2" pin="9" pinfunction="Pin_9" pintype="passive+no_connect"/>
+    </net>
+    <net code="27" name="unconnected-(J2-Pin_10-Pad10)" class="Default">
+      <node ref="J2" pin="10" pinfunction="Pin_10" pintype="passive+no_connect"/>
+    </net>
+    <net code="28" name="unconnected-(J2-Pin_17-Pad17)" class="Default">
+      <node ref="J2" pin="17" pinfunction="Pin_17" pintype="passive+no_connect"/>
+    </net>
+    <net code="29" name="unconnected-(J2-Pin_18-Pad18)" class="Default">
+      <node ref="J2" pin="18" pinfunction="Pin_18" pintype="passive+no_connect"/>
+    </net>
+    <net code="30" name="unconnected-(U1-FIX8-Pad8)" class="Default">
+      <node ref="U1" pin="8" pinfunction="FIX8" pintype="passive+no_connect"/>
+    </net>
+    <net code="31" name="unconnected-(U1-FIX9-Pad9)" class="Default">
+      <node ref="U1" pin="9" pinfunction="FIX9" pintype="passive+no_connect"/>
+    </net>
+    <net code="32" name="unconnected-(U1-FIX10-Pad10)" class="Default">
+      <node ref="U1" pin="10" pinfunction="FIX10" pintype="passive+no_connect"/>
+    </net>
+    <net code="33" name="unconnected-(U2-NC-Pad1)" class="Default">
+      <node ref="U2" pin="1" pinfunction="NC" pintype="no_connect"/>
+    </net>
+  </nets>
+</export>

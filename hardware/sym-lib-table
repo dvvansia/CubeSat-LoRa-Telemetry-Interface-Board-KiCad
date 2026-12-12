@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "P07_LoRa")(type "KiCad")(uri "${KIPRJMOD}/Libraries/Symbols/P07_LoRa.kicad_sym")(options "")(descr "Project 07 symbols: EBYTE E220-900T22D"))
+)

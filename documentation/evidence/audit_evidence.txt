@@ -1,0 +1,191 @@
+======================================================================
+P03_PDU: CubeSat_PDU_KiCad/00_Project/CubeSat_PDU.kicad_sch  (36 components, 11 nets)
+
+J1  value=SOLAR_PANEL  footprint=Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical  MPN=JST B2B-XH-A (header) / XHP-2 (housing)  mfr=JST
+   pin   1: /POWER_INPUT/SOLAR_IN
+   pin   2: GND
+
+J2  value=BATTERY_2S  footprint=Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical  MPN=JST B2B-XH-A (header) / XHP-2 (housing)  mfr=JST
+   pin   1: /POWER_INPUT/BATTERY_IN
+   pin   2: GND
+
+J3  value=PAYLOAD_5V  footprint=Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical  MPN=JST B2B-XH-A (header) / XHP-2 (housing)  mfr=JST
+   pin   1: /+5V_MAIN
+   pin   2: GND
+
+J4  value=OBC_3V3  footprint=Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical  MPN=JST B2B-XH-A (header) / XHP-2 (housing)  mfr=JST
+   pin   1: /+3V3_MAIN
+   pin   2: GND
+
+J5  value=SENSOR_3V3  footprint=Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical  MPN=JST B2B-XH-A (header) / XHP-2 (housing)  mfr=JST
+   pin   1: /+3V3_MAIN
+   pin   2: GND
+
+U1  value=LM2937IMP-5.0  footprint=Package_TO_SOT_SMD:SOT-223-3_TabPin2  MPN=LM2937IMP-5.0/NOPB  mfr=Texas Instruments
+   pin   1: /VIN_PROTECTED
+   pin   2: GND
+   pin   3: /+5V_MAIN
+
+U2  value=LM1117IMP-3.3  footprint=Package_TO_SOT_SMD:SOT-223-3_TabPin2  MPN=LM1117IMP-3.3/NOPB  mfr=Texas Instruments
+   pin   1: GND
+   pin   2: /+3V3_MAIN
+   pin   3: /VIN_PROTECTED
+
+F1  value=2A 0466002.NR  footprint=Fuse:Fuse_1206_3216Metric  MPN=0466002.NR  mfr=Littelfuse
+   pin   1: /VIN_MAIN
+   pin   2: /INPUT_PROTECTION/VIN_FUSED
+
+Q1  value=DMP3099L  footprint=Package_TO_SOT_SMD:SOT-23  MPN=DMP3099L-7  mfr=Diodes Inc.
+   pin   1: Net-(Q1-G)
+   pin   2: /VIN_PROTECTED
+   pin   3: /INPUT_PROTECTION/VIN_FUSED
+
+D3  value=SMAJ10A  footprint=Diode_SMD:D_SMA  MPN=SMAJ10A  mfr=Littelfuse
+   pin   1: /INPUT_PROTECTION/VIN_FUSED
+   pin   2: GND
+======================================================================
+P04_MAG: CubeSat_Magnetometer_Interface/00_Project/CubeSat_Magnetometer.kicad_sch  (21 components, 17 nets)
+
+J1  value=PWR_3V3_IN  footprint=Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical  MPN=B2B-XH-A (header) / XHP-2 (housing)  mfr=JST
+   pin   1: /POWER_INPUT/+3V3_IN
+   pin   2: GND
+
+J2  value=OBC_IF  footprint=Connector_JST:JST_GH_BM06B-GHS-TBT_1x06-1MP_P1.25mm_Vertical  MPN=BM06B-GHS-TBT (header) / GHR-06V-S (housing)  mfr=JST
+   pin   1: /+3V3_OBC
+   pin   2: /I2C_SCL
+   pin   3: GND
+   pin   4: /I2C_SDA
+   pin   5: /MAG_INT
+   pin   6: GND
+   pin  MP: unconnected-(J2-MountPin-PadMP)
+
+JP1  value=OPEN  footprint=Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm  MPN=  mfr=
+   pin   1: /+3V3_OBC
+   pin   2: /POWER_INPUT/+3V3_IN
+======================================================================
+P05_MULTI: CubeSat_Multi_Sensor_Board/00_Project/CubeSat_Multi_Sensor.kicad_sch  (36 components, 19 nets)
+
+J1  value=PWR_3V3_IN  footprint=Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical  MPN=B2B-XH-A (header) / XHP-2 (housing)  mfr=JST
+   pin   1: /POWER_INPUT/+3V3_IN
+   pin   2: GND
+
+J2  value=OBC_IF  footprint=Connector_JST:JST_GH_BM15B-GHS-TBT_1x15-1MP_P1.25mm_Vertical  MPN=BM15B-GHS-TBT (header) / GHR-15V-S (housing)  mfr=JST
+   pin   1: /+3V3_OBC
+   pin   2: GND
+   pin   3: /I2C_SCL
+   pin   4: /I2C_SDA
+   pin   5: GND
+   pin   6: /IMU_SCK
+   pin   7: /IMU_MOSI
+   pin   8: /IMU_MISO
+   pin   9: GND
+   pin  10: /IMU_CS_ACC
+   pin  11: /IMU_CS_GYRO
+   pin  12: /IMU_INT1
+   pin  13: /IMU_INT2
+   pin  14: /TEMP_ALERT
+   pin  15: GND
+   pin  MP: unconnected-(J2-MountPin-PadMP)
+
+JP1  value=OPEN  footprint=Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm  MPN=  mfr=
+   pin   1: /+3V3_OBC
+   pin   2: /POWER_INPUT/+3V3_IN
+======================================================================
+P06_OBC: CubeSat_OBC_Data_Handling_Board/01_KiCad_Project/CubeSat_OBC.kicad_sch  (139 components, 119 nets)
+
+J101  value=PWR_5V_IN  footprint=Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical  MPN=B2B-XH-A(LF)(SN)  mfr=JST
+   pin   1: /POWER_INPUT/VIN_CONN
+   pin   2: GND
+
+J901  value=EXPANSION  footprint=Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical  MPN=TSW-110-07-G-D  mfr=Samtec
+   pin   1: +3V3_MAIN
+   pin   2: +3V3_MAIN
+   pin   3: GND
+   pin   4: GND
+   pin   5: /EXPANSION_CONNECTORS/EXP_UART_TX_C
+   pin   6: /EXPANSION_CONNECTORS/EXP_UART_RX_C
+   pin   7: /SENSOR_SCL
+   pin   8: /SENSOR_SDA
+   pin   9: /CAN_H
+   pin  10: /CAN_L
+   pin  11: /EXPANSION_CONNECTORS/EXP_GPIO1_C
+   pin  12: /EXPANSION_CONNECTORS/EXP_GPIO2_C
+   pin  13: /EXPANSION_CONNECTORS/EXP_GPIO3_C
+   pin  14: GND
+   pin  15: GND
+   pin  16: GND
+   pin  17: /EXPANSION_CONNECTORS/+5V_EXP
+   pin  18: /EXPANSION_CONNECTORS/+5V_EXP
+   pin  19: GND
+   pin  20: GND
+
+JP901  value=OPEN  footprint=Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm  MPN=-  mfr=-
+   pin   1: +5V_IN
+   pin   2: /EXPANSION_CONNECTORS/+5V_EXP
+
+F101  value=0.5A PTC  footprint=Fuse:Fuse_1812_4532Metric  MPN=MF-MSMF050-2  mfr=Bourns
+   pin   1: /POWER_INPUT/VIN_CONN
+   pin   2: /POWER_INPUT/VIN_FUSED
+
+Q101  value=DMP3099L  footprint=Package_TO_SOT_SMD:SOT-23  MPN=DMP3099L-7  mfr=Diodes Inc.
+   pin   1: /POWER_INPUT/Q101_GATE
+   pin   2: +5V_IN
+   pin   3: /POWER_INPUT/VIN_FUSED
+
+D101  value=SMAJ5.0A  footprint=Diode_SMD:D_SMA  MPN=SMAJ5.0A-E3/61  mfr=Vishay
+   pin   1: /POWER_INPUT/VIN_FUSED
+   pin   2: GND
+
+P06 J901 signal trace to MCU (through series parts):
+  NET +5V_IN: C101.1(10uF), C102.1(100nF), FB101.1(220R@100MHz), JP901.1(A), Q101.2(S), R105.1(15k), TP101.1(1)
+  NET /EXPANSION_CONNECTORS/+5V_EXP: J901.17(Pin_17), J901.18(Pin_18), JP901.2(B)
+  NET /EXPANSION_CONNECTORS/EXP_GPIO1_C: J901.11(Pin_11), R901.2(100)
+  NET /EXPANSION_CONNECTORS/EXP_GPIO2_C: J901.12(Pin_12), R902.2(100)
+  NET /EXPANSION_CONNECTORS/EXP_GPIO3_C: J901.13(Pin_13), R903.2(100)
+  NET /EXPANSION_CONNECTORS/EXP_UART_RX_C: J901.6(Pin_6), R906.1(100)
+  NET /EXPANSION_CONNECTORS/EXP_UART_TX_C: J901.5(Pin_5), R905.2(100)
+  NET /EXP_GPIO1: R901.1(100), U201.11(PC3)
+  NET /EXP_GPIO2: R902.1(100), U201.41(PA8)
+  NET /EXP_GPIO3: R903.1(100), U201.43(PA10)
+  NET /EXP_UART_RX: R906.2(100), U201.8(PC0)
+  NET /EXP_UART_TX: R905.1(100), U201.9(PC1)
+======================================================================
+P06 PCB: outline 90.27 x 95.99 mm, origin (99.95,99.95)
+  H903 MountingHole:MountingHole_3.2mm_M3 side=top pos rel. outline=(4.049,91.940) rot=0.0
+  J101 Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical side=top pos rel. outline=(10.800,10.525) rot=0.0
+  H901 MountingHole:MountingHole_3.2mm_M3 side=top pos rel. outline=(4.049,4.050) rot=0.0
+  J901 Connector_PinHeader_2.54mm:PinHeader_2x10_P2.54mm_Vertical side=top pos rel. outline=(64.480,88.775) rot=-90.0
+     pad  1 (64.480,88.775) net=+3V3_MAIN
+     pad  2 (64.480,91.315) net=+3V3_MAIN
+     pad  3 (61.940,88.775) net=GND
+     pad  4 (61.940,91.315) net=GND
+     pad  5 (59.400,88.775) net=/EXPANSION_CONNECTORS/EXP_UART_TX_C
+     pad  6 (59.400,91.315) net=/EXPANSION_CONNECTORS/EXP_UART_RX_C
+     pad  7 (56.860,88.775) net=/SENSOR_SCL
+     pad  8 (56.860,91.315) net=/SENSOR_SDA
+     pad  9 (54.320,88.775) net=/CAN_H
+     pad 10 (54.320,91.315) net=/CAN_L
+     pad 11 (51.780,88.775) net=/EXPANSION_CONNECTORS/EXP_GPIO1_C
+     pad 12 (51.780,91.315) net=/EXPANSION_CONNECTORS/EXP_GPIO2_C
+     pad 13 (49.240,88.775) net=/EXPANSION_CONNECTORS/EXP_GPIO3_C
+     pad 14 (49.240,91.315) net=GND
+     pad 15 (46.700,88.775) net=GND
+     pad 16 (46.700,91.315) net=GND
+     pad 17 (44.160,88.775) net=/EXPANSION_CONNECTORS/+5V_EXP
+     pad 18 (44.160,91.315) net=/EXPANSION_CONNECTORS/+5V_EXP
+     pad 19 (41.620,88.775) net=GND
+     pad 20 (41.620,91.315) net=GND
+  H904 MountingHole:MountingHole_3.2mm_M3 side=top pos rel. outline=(86.219,91.940) rot=0.0
+  H902 MountingHole:MountingHole_3.2mm_M3 side=top pos rel. outline=(86.219,4.050) rot=0.0
+======================================================================
+EBYTE PcbLib footprints: PE220-230T22S, PE220-230T30S, PE220-400M22S, PE220-400M30S, PE220-400T22D, PE220-400T22S, PE220-400T30S, PE220-900M22S, PE220-900M30S, PE220-900T30S
+  pad  1 pos=(0.000,0.000) size=1.50x2.00 drill=0.90
+  pad  2 pos=(0.000,2.540) size=1.50x2.00 drill=0.90
+  pad  3 pos=(0.000,5.080) size=1.50x2.00 drill=0.90
+  pad  4 pos=(0.000,7.620) size=1.50x2.00 drill=0.90
+  pad  5 pos=(0.000,10.160) size=1.50x2.00 drill=0.90
+  pad  6 pos=(0.000,12.700) size=1.50x2.00 drill=0.90
+  pad  7 pos=(0.000,15.240) size=1.50x2.00 drill=0.90
+  pad  8 pos=(31.490,5.430) size=1.60x1.60 drill=1.00
+  pad  9 pos=(31.490,2.890) size=1.60x1.60 drill=1.00
+  pad 10 pos=(31.490,0.350) size=1.60x1.60 drill=1.00

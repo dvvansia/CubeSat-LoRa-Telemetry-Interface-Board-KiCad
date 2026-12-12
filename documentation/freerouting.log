@@ -1,0 +1,30 @@
+2026-12-11 21:58:28.896 INFO   Freerouting CLI v2.6.0 (build-date: 2026-11-25)
+2026-12-11 21:58:28.924 INFO   Hardware: 12 CPU cores, 6017 MB RAM
+2026-12-11 21:58:29.051 WARN   The '-mp' command-line flag is deprecated and will be removed in a future release; use '--router.autorouter.max_passes' instead.
+2026-12-11 21:58:29.359 INFO   [B4F3A9\B1CE0B] Loading board file 'CubeSat_LoRa_Telemetry.dsn'...
+2026-12-11 21:58:29.393 WARN   Non-ansi character '+' found at position 3537 just after 'TestPoint:TestPoint_Keystone_5000-5004_Miniature'.
+2026-12-11 21:58:29.393 WARN   Non-ansi character '+' found at position 40722 just after 'Via[0-1]_700:350_um'.
+2026-12-11 21:58:29.426 INFO   Layer 'F.Cu' contains a power plane / large copper pour covering >=30% of the board; associated net(s) configured for plane routing.
+2026-12-11 21:58:29.426 INFO   Layer 'B.Cu' contains a power plane / large copper pour covering >=30% of the board; associated net(s) configured for plane routing.
+2026-12-11 21:58:29.435 INFO   [B4F3A9\B1CE0B] Job 'B4F3A9\B1CE0B' started at 2026-12-11T20:58:29.435706300Z.
+2026-12-11 21:58:29.522 INFO   [B4F3A9\B1CE0B] Pipeline thread limits: autorouter pass is single-threaded, optimizer.max_threads=11.
+2026-12-11 21:58:29.567 INFO   [B4F3A9\B1CE0B] Fanout stage started on board '015995da2b6908c4fdb21f2b39a868de' with 35 of 49 SMD pins needing fanout (14 already connected, 0 netless, 0 ignored).
+2026-12-11 21:58:29.568 INFO   BGA detector: evaluated 22 SMD component(s); none met the BGA area-array threshold (minPins=9).
+2026-12-11 21:58:29.568 INFO   [B4F3A9\B1CE0B] BGA detector: evaluated 22 SMD component(s); none met the BGA area-array threshold (minPins=9).
+2026-12-11 21:58:29.898 INFO   [B4F3A9\B1CE0B] Fanout pass #1 on board '6144d5b6e5ebe23cbd0d8b325be5e2c4' completed in 0.32 seconds with 32 SMD pins fanouted, 0 not routed, 0 insert errors, +11 extra vias (0 SMD pins still to check in pass, ripup costs=100).
+2026-12-11 21:58:29.915 INFO   [B4F3A9\B1CE0B] Fanout pass #2 on board '6144d5b6e5ebe23cbd0d8b325be5e2c4' completed in 0.01 seconds with 0 SMD pins fanouted, 0 not routed, 0 insert errors, +0 extra vias (0 SMD pins still to check in pass, ripup costs=200).
+2026-12-11 21:58:29.919 INFO   [B4F3A9\B1CE0B] Fanout stage completed: started with 49 total SMD pins, completed in 0.35 seconds, escaped pins: 48/49 (98.0%), using 0.13 total CPU seconds, 0.11 GB total allocated, and 62.3 MB peak heap usage.
+2026-12-11 21:58:29.942 INFO   [B4F3A9\B1CE0B] Auto-routing stage started on board '6144d5b6e5ebe23cbd0d8b325be5e2c4' with baseline score 463.20 for 31 unrouted items.
+2026-12-11 21:58:30.633 INFO   [B4F3A9\B1CE0B] Auto-routing pass #1 on board '6144d5b6e5ebe23cbd0d8b325be5e2c4' was completed in 0.67 seconds with score 965.37 (2 unrouted and 0 violations).
+2026-12-11 21:58:30.971 INFO   [B4F3A9\B1CE0B] Auto-routing pass #2 on board '4b418ea190f8808b6572f719c03d77ca' was completed in 0.28 seconds with score 1000.00 (0 unrouted and 0 violations).
+2026-12-11 21:58:31.012 INFO   [B4F3A9\B1CE0B] Auto-routing pass #3 on board 'd1ca679922841db042f3a761c47d18ff' was completed in 0.01 seconds with score 1000.00 (0 unrouted and 0 violations).
+2026-12-11 21:58:31.077 INFO   [B4F3A9\B1CE0B] Auto-routing stage completed: started with 52 unrouted nets, completed in 1.55 seconds, final score: 1000.00 (0 unrouted and 0 violations), using 0.00 total CPU seconds, 0.00 GB total allocated, and 17.1 MB peak heap usage.
+2026-12-11 21:58:31.112 INFO   [B4F3A9\B1CE0B] Optimization stage started on board '464ff3578e1d6cde54c69a35abc641e5'. Baseline router score: 1000.00, optimizer score: -667.35, incomplete connections: 0, clearance violations: 0.
+2026-12-11 21:58:33.475 INFO   [B4F3A9\B1CE0B] Optimizer pass #1 on board '3b8600e12396c18d09084a8095629a34' was completed in 2.33 seconds with the score of -651.01 (0 unrouted and 0 violations).
+2026-12-11 21:58:33.505 INFO   [B4F3A9\B1CE0B] Optimizer pass #1: optimizer score -667.35 -> -651.01 (IMPROVED, 0.9802% of the excess), router score: 1000.00, incomplete connections: 0, clearance violations: 0.
+2026-12-11 21:58:33.506 INFO   [B4F3A9\B1CE0B] Stopping optimizer because the improvement in this pass (0.9802%) is below the threshold (2.50%).
+2026-12-11 21:58:33.621 INFO   [B4F3A9\B1CE0B] Step slide: 0 of 46 tried moves kept in 1 passes, trace length 926.66 -> 926.66 mm, bends 118 -> 118, vias 150 -> 150, incomplete connections 0 -> 0, clearance violations 0 -> 0, in 0.11 seconds using 0.03 CPU seconds.
+2026-12-11 21:58:33.642 INFO   [B4F3A9\B1CE0B] Optimization stage completed:. Baseline router score: 1000.00, baseline optimizer score: -667.35, final router score: 1000.00, final optimizer score: 0.00, completed in 2.51 seconds, using 7.02 total CPU seconds, 2.29 GB total allocated, and 114.4 MB peak heap usage.
+2026-12-11 21:58:33.648 INFO   [B4F3A9\B1CE0B] Job 'B4F3A9\B1CE0B' finished with state: COMPLETED (elapsed: 4.21 seconds, finished at UTC: 2026-12-11T20:58:33.648025900Z).
+2026-12-11 21:58:33.695 INFO   Saving output file '<workspace>/CubeSat_LoRa_Telemetry_Interface_Board\.\05_Documentation\PCB_Layout\Freerouting\CubeSat_LoRa_Telemetry.ses' (SES)...
+2026-12-11 21:58:33.696 INFO   Successfully saved output file '<workspace>/CubeSat_LoRa_Telemetry_Interface_Board\.\05_Documentation\PCB_Layout\Freerouting\CubeSat_LoRa_Telemetry.ses' (18583 bytes).

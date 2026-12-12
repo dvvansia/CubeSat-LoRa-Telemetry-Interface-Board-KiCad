@@ -1,0 +1,21 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "05f75ede-cb59-5a13-bb67-dc38988e23d7")
+	(paper "A3")
+	(title_block
+		(title "P07 - 05 ANTENNA_INTERFACE")
+		(date "2026-12-11")
+		(rev "0.1")
+		(company "Educational bench design - NOT flight qualified, NOT RF tested")
+		(comment 1 "Sheet 05 ANTENNA_INTERFACE")
+		(comment 2 "Parent: ROOT (CubeSat_LoRa_Telemetry.kicad_sch)")
+	)
+	(lib_symbols
+	)
+	(rectangle (start 15.24 25.4) (end 381 190.5) (stroke (width 0.254) (type dash) (color 0 72 132 1)) (fill (type none)) (uuid "3f0f7d81-4e14-5382-9292-85ac6615c604"))
+	(text "ANTENNA INTERFACE - DOCUMENTATION ONLY (the RF path is entirely inside U1)" (exclude_from_sim no) (at 16.51 26.67 0) (effects (font (size 1.5 1.5) (bold yes)) (justify left top)) (uuid "334c4bb7-89d9-576b-a6cb-d1befb41e171"))
+	(text "1. Antenna port: SMA-K (female) on the E220-900T22D module, ~50 Ohm. No RF trace, matching network or RF connector on P07.\n2. Frequency: CH 18 = 868.125 MHz (EU/DE SRD band 48, 868.0-868.6 MHz).  Module setting 13 dBm (+/-1 dB).\n3. Limit: 25 mW ERP = 13.98 dBm (BNetzA Vfg. 91/2025, Table 2 band 48; (EU) 2006/771 as amended by 2025/105).\n   ERP = P_conducted(measured) + G_antenna(dBi) - 2.15 dB - cable/connector loss.\n   Antenna directly on the SMA: gain <= 2.0 dBi (worst case 13 + 1 + 2.0 - 2.15 = 13.85 dBm = 24.3 mW).\n   A 2.15 dBi dipole with no loss gives 14.0 dBm = 25.1 mW -> exceeds the limit: measure first or use 10 dBm.\n4. Duty cycle <= 1 % per transmitter, Tobs = 1 h rolling -> 36 s TX per hour (firmware-enforced on the OBC).\n5. Bench rule: configure 13 dBm / CH 18 in mode 3 BEFORE any antenna is fitted (factory default 22 dBm = 158 mW).\n   Conducted measurements into a 20-30 dB attenuator / 50 Ohm dummy load; never transmit into an open SMA.\n6. PCB: module at the board edge, SMA overhangs the outline by ~12.5 mm. No tracks or vias under the module\n   (EBYTE layout advice), continuous GND pour on both layers there; antenna outside any metal enclosure.\n7. Not claimed: RF test, ERP measurement, EU conformity (no EU DoC for the E220 found yet), flight qualification.\n\nDetails: 03_Engineering_Calculations/RF_Analysis/RF_Link_Budget.md and\n         05_Documentation/Interface_Control_Document/Regulatory_Operating_Constraints.md" (exclude_from_sim no) (at 20.32 35.56 0) (effects (font (size 1.8 1.8)) (justify left top)) (uuid "28e7d988-947b-56a7-8589-7d504539e129"))
+	(embedded_fonts no)
+)

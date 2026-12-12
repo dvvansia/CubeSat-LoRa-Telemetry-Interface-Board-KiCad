@@ -1,0 +1,1223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<export version="E">
+  <design>
+    <source><workspace>/CubeSat_PDU_KiCad\00_Project\CubeSat_PDU.kicad_sch</source>
+    <date>2026-12-11T21:26:20+0100</date>
+    <tool>Eeschema 9.0.7</tool>
+    <sheet number="1" name="/" tstamps="/">
+      <title_block>
+        <title>CubeSat PDU - Sheet 00: ROOT / System architecture</title>
+        <company>Educational design - NOT flight qualified</company>
+        <rev>1.0</rev>
+        <date>2026-12-10</date>
+        <source>CubeSat_PDU.kicad_sch</source>
+        <comment number="1" value="Sheet 00 ROOT - system architecture"/>
+        <comment number="2" value="Battery bus 7.4 V nom. | +5V_MAIN | +3V3_MAIN | common GND"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="2" name="/POWER_INPUT/" tstamps="/ae0230e3-a3eb-5e8c-bbd0-32b92892c6bb/">
+      <title_block>
+        <title>CubeSat PDU - Sheet 01: POWER_INPUT</title>
+        <company>Educational design - NOT flight qualified</company>
+        <rev>1.0</rev>
+        <date>2026-12-10</date>
+        <source>01_POWER_INPUT.kicad_sch</source>
+        <comment number="1" value="Hierarchical sheet POWER_INPUT"/>
+        <comment number="2" value="Parent: ROOT (CubeSat_PDU.kicad_sch)"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="3" name="/INPUT_PROTECTION/" tstamps="/8e8506c2-5ba1-5032-aba2-45f7a37520ac/">
+      <title_block>
+        <title>CubeSat PDU - Sheet 02: INPUT_PROTECTION</title>
+        <company>Educational design - NOT flight qualified</company>
+        <rev>1.0</rev>
+        <date>2026-12-10</date>
+        <source>02_INPUT_PROTECTION.kicad_sch</source>
+        <comment number="1" value="Hierarchical sheet INPUT_PROTECTION"/>
+        <comment number="2" value="Parent: ROOT (CubeSat_PDU.kicad_sch)"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="4" name="/VOLTAGE_REGULATION/" tstamps="/61321875-29ab-51e7-9da3-32f824cf0a02/">
+      <title_block>
+        <title>CubeSat PDU - Sheet 03: VOLTAGE_REGULATION</title>
+        <company>Educational design - NOT flight qualified</company>
+        <rev>1.0</rev>
+        <date>2026-12-10</date>
+        <source>03_VOLTAGE_REGULATION.kicad_sch</source>
+        <comment number="1" value="Hierarchical sheet VOLTAGE_REGULATION"/>
+        <comment number="2" value="Parent: ROOT (CubeSat_PDU.kicad_sch)"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+    <sheet number="5" name="/POWER_DISTRIBUTION/" tstamps="/d8ca5f83-57ae-5ba9-b07c-d4c5dd50bcd9/">
+      <title_block>
+        <title>CubeSat PDU - Sheet 04: POWER_DISTRIBUTION</title>
+        <company>Educational design - NOT flight qualified</company>
+        <rev>1.0</rev>
+        <date>2026-12-10</date>
+        <source>04_POWER_DISTRIBUTION.kicad_sch</source>
+        <comment number="1" value="Hierarchical sheet POWER_DISTRIBUTION"/>
+        <comment number="2" value="Parent: ROOT (CubeSat_PDU.kicad_sch)"/>
+        <comment number="3" value=""/>
+        <comment number="4" value=""/>
+        <comment number="5" value=""/>
+        <comment number="6" value=""/>
+        <comment number="7" value=""/>
+        <comment number="8" value=""/>
+        <comment number="9" value=""/>
+      </title_block>
+    </sheet>
+  </design>
+  <components>
+    <comp ref="C1">
+      <value>10uF 25V</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <description>Ceramic capacitor</description>
+      <fields>
+        <field name="Spec">10uF 25V X7R 1206</field>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Ceramic capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Spec" value="10uF 25V X7R 1206"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="POWER_INPUT"/>
+      <property name="Sheetfile" value="01_POWER_INPUT.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/POWER_INPUT/" tstamps="/ae0230e3-a3eb-5e8c-bbd0-32b92892c6bb/"/>
+      <tstamps>eac91969-a55e-577d-8da6-3d10c80f52e6</tstamps>
+    </comp>
+    <comp ref="C2">
+      <value>100nF 50V</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Ceramic capacitor</description>
+      <fields>
+        <field name="Spec">100nF 50V X7R 0603</field>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Ceramic capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Spec" value="100nF 50V X7R 0603"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="POWER_INPUT"/>
+      <property name="Sheetfile" value="01_POWER_INPUT.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/POWER_INPUT/" tstamps="/ae0230e3-a3eb-5e8c-bbd0-32b92892c6bb/"/>
+      <tstamps>590927ac-a103-545e-83bf-6954e3c89204</tstamps>
+    </comp>
+    <comp ref="C3">
+      <value>10uF 25V</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <description>Ceramic capacitor</description>
+      <fields>
+        <field name="Spec">10uF 25V X7R 1206</field>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Ceramic capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Spec" value="10uF 25V X7R 1206"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="POWER_INPUT"/>
+      <property name="Sheetfile" value="01_POWER_INPUT.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/POWER_INPUT/" tstamps="/ae0230e3-a3eb-5e8c-bbd0-32b92892c6bb/"/>
+      <tstamps>8e9878f2-f19f-56fc-b85a-9d6d63fc4317</tstamps>
+    </comp>
+    <comp ref="C4">
+      <value>100nF 50V</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Ceramic capacitor</description>
+      <fields>
+        <field name="Spec">100nF 50V X7R 0603</field>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Ceramic capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Spec" value="100nF 50V X7R 0603"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="POWER_INPUT"/>
+      <property name="Sheetfile" value="01_POWER_INPUT.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/POWER_INPUT/" tstamps="/ae0230e3-a3eb-5e8c-bbd0-32b92892c6bb/"/>
+      <tstamps>d6742342-f047-5ee8-b01d-42ccfa618fdf</tstamps>
+    </comp>
+    <comp ref="D1">
+      <value>SS34</value>
+      <footprint>Diode_SMD:D_SMC</footprint>
+      <datasheet>https://www.vishay.com/docs/88751/ss32.pdf</datasheet>
+      <description>40V 3A Schottky Diode, SMA</description>
+      <fields>
+        <field name="Manufacturer">Vishay</field>
+        <field name="MPN">SS34-E3/57T</field>
+        <field name="Spec">40 V, 3 A Schottky, VF &lt;= 0.5 V @ 3 A, SMC (DO-214AB)</field>
+        <field name="Footprint">Diode_SMD:D_SMC</field>
+        <field name="Datasheet">https://www.vishay.com/docs/88751/ss32.pdf</field>
+        <field name="Description">40V 3A Schottky Diode, SMA</field>
+      </fields>
+      <libsource lib="Diode" part="SS34" description="40V 3A Schottky Diode, SMA"/>
+      <property name="Manufacturer" value="Vishay"/>
+      <property name="MPN" value="SS34-E3/57T"/>
+      <property name="Spec" value="40 V, 3 A Schottky, VF &lt;= 0.5 V @ 3 A, SMC (DO-214AB)"/>
+      <property name="Sheetname" value="POWER_INPUT"/>
+      <property name="Sheetfile" value="01_POWER_INPUT.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="D*SMA*"/>
+      <sheetpath names="/POWER_INPUT/" tstamps="/ae0230e3-a3eb-5e8c-bbd0-32b92892c6bb/"/>
+      <tstamps>ee409f41-6e5c-58fc-a971-7ee5fb461cd4</tstamps>
+    </comp>
+    <comp ref="D2">
+      <value>SS34</value>
+      <footprint>Diode_SMD:D_SMC</footprint>
+      <datasheet>https://www.vishay.com/docs/88751/ss32.pdf</datasheet>
+      <description>40V 3A Schottky Diode, SMA</description>
+      <fields>
+        <field name="Manufacturer">Vishay</field>
+        <field name="MPN">SS34-E3/57T</field>
+        <field name="Spec">40 V, 3 A Schottky, VF &lt;= 0.5 V @ 3 A, SMC (DO-214AB)</field>
+        <field name="Footprint">Diode_SMD:D_SMC</field>
+        <field name="Datasheet">https://www.vishay.com/docs/88751/ss32.pdf</field>
+        <field name="Description">40V 3A Schottky Diode, SMA</field>
+      </fields>
+      <libsource lib="Diode" part="SS34" description="40V 3A Schottky Diode, SMA"/>
+      <property name="Manufacturer" value="Vishay"/>
+      <property name="MPN" value="SS34-E3/57T"/>
+      <property name="Spec" value="40 V, 3 A Schottky, VF &lt;= 0.5 V @ 3 A, SMC (DO-214AB)"/>
+      <property name="Sheetname" value="POWER_INPUT"/>
+      <property name="Sheetfile" value="01_POWER_INPUT.kicad_sch"/>
+      <property name="ki_keywords" value="diode Schottky"/>
+      <property name="ki_fp_filters" value="D*SMA*"/>
+      <sheetpath names="/POWER_INPUT/" tstamps="/ae0230e3-a3eb-5e8c-bbd0-32b92892c6bb/"/>
+      <tstamps>4f39338d-8f1e-5318-ba60-8c77a119e5ed</tstamps>
+    </comp>
+    <comp ref="J1">
+      <value>SOLAR_PANEL</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <datasheet>https://www.jst-mfg.com/product/pdf/eng/eXH.pdf</datasheet>
+      <description>2-pin JST XH 2.50 mm input connector: pin 1 = +, pin 2 = GND</description>
+      <fields>
+        <field name="MPN">JST B2B-XH-A (header) / XHP-2 (housing)</field>
+        <field name="Manufacturer">JST</field>
+        <field name="Spec">2-pin 2.50 mm pitch, 3 A / 250 V AC/DC</field>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet">https://www.jst-mfg.com/product/pdf/eng/eXH.pdf</field>
+        <field name="Description">2-pin JST XH 2.50 mm input connector: pin 1 = +, pin 2 = GND</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="JST B2B-XH-A (header) / XHP-2 (housing)"/>
+      <property name="Manufacturer" value="JST"/>
+      <property name="Spec" value="2-pin 2.50 mm pitch, 3 A / 250 V AC/DC"/>
+      <property name="Sheetname" value="POWER_INPUT"/>
+      <property name="Sheetfile" value="01_POWER_INPUT.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/POWER_INPUT/" tstamps="/ae0230e3-a3eb-5e8c-bbd0-32b92892c6bb/"/>
+      <tstamps>0ebf05f9-0356-56d5-83da-368af3ba0580</tstamps>
+    </comp>
+    <comp ref="J2">
+      <value>BATTERY_2S</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <datasheet>https://www.jst-mfg.com/product/pdf/eng/eXH.pdf</datasheet>
+      <description>2-pin JST XH 2.50 mm input connector: pin 1 = +, pin 2 = GND</description>
+      <fields>
+        <field name="MPN">JST B2B-XH-A (header) / XHP-2 (housing)</field>
+        <field name="Manufacturer">JST</field>
+        <field name="Spec">2-pin 2.50 mm pitch, 3 A / 250 V AC/DC</field>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet">https://www.jst-mfg.com/product/pdf/eng/eXH.pdf</field>
+        <field name="Description">2-pin JST XH 2.50 mm input connector: pin 1 = +, pin 2 = GND</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="JST B2B-XH-A (header) / XHP-2 (housing)"/>
+      <property name="Manufacturer" value="JST"/>
+      <property name="Spec" value="2-pin 2.50 mm pitch, 3 A / 250 V AC/DC"/>
+      <property name="Sheetname" value="POWER_INPUT"/>
+      <property name="Sheetfile" value="01_POWER_INPUT.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/POWER_INPUT/" tstamps="/ae0230e3-a3eb-5e8c-bbd0-32b92892c6bb/"/>
+      <tstamps>e7a1104a-8996-5628-b5d6-30ba7db5fee1</tstamps>
+    </comp>
+    <comp ref="C5">
+      <value>10uF 25V</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <description>Ceramic capacitor</description>
+      <fields>
+        <field name="Spec">10uF 25V X7R 1206</field>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Ceramic capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Spec" value="10uF 25V X7R 1206"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="INPUT_PROTECTION"/>
+      <property name="Sheetfile" value="02_INPUT_PROTECTION.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/INPUT_PROTECTION/" tstamps="/8e8506c2-5ba1-5032-aba2-45f7a37520ac/"/>
+      <tstamps>08632ed0-a2b9-5c35-8bf3-e7944ff97e82</tstamps>
+    </comp>
+    <comp ref="C6">
+      <value>100nF 50V</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Ceramic capacitor</description>
+      <fields>
+        <field name="Spec">100nF 50V X7R 0603</field>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Ceramic capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Spec" value="100nF 50V X7R 0603"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="INPUT_PROTECTION"/>
+      <property name="Sheetfile" value="02_INPUT_PROTECTION.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/INPUT_PROTECTION/" tstamps="/8e8506c2-5ba1-5032-aba2-45f7a37520ac/"/>
+      <tstamps>77e967dd-4952-5757-97e9-aa94c2177e5d</tstamps>
+    </comp>
+    <comp ref="D3">
+      <value>SMAJ10A</value>
+      <footprint>Diode_SMD:D_SMA</footprint>
+      <datasheet>https://www.littelfuse.com/media?resourcetype=datasheets&amp;itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&amp;filename=smaj-datasheet</datasheet>
+      <description>400W unidirectional Transient Voltage Suppressor, 10.0Vr, SMA(DO-214AC)</description>
+      <fields>
+        <field name="Manufacturer">Littelfuse</field>
+        <field name="MPN">SMAJ10A</field>
+        <field name="Spec">400 W TVS, VR 10 V, VBR 11.1-12.3 V, VC 17.0 V @ 23.5 A, SMA</field>
+        <field name="Footprint">Diode_SMD:D_SMA</field>
+        <field name="Datasheet">https://www.littelfuse.com/media?resourcetype=datasheets&amp;itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&amp;filename=smaj-datasheet</field>
+        <field name="Description">400W unidirectional Transient Voltage Suppressor, 10.0Vr, SMA(DO-214AC)</field>
+      </fields>
+      <libsource lib="Diode" part="SMAJ10A" description="400W unidirectional Transient Voltage Suppressor, 10.0Vr, SMA(DO-214AC)"/>
+      <property name="Manufacturer" value="Littelfuse"/>
+      <property name="MPN" value="SMAJ10A"/>
+      <property name="Spec" value="400 W TVS, VR 10 V, VBR 11.1-12.3 V, VC 17.0 V @ 23.5 A, SMA"/>
+      <property name="Sheetname" value="INPUT_PROTECTION"/>
+      <property name="Sheetfile" value="02_INPUT_PROTECTION.kicad_sch"/>
+      <property name="ki_keywords" value="unidirectional diode TVS voltage suppressor"/>
+      <property name="ki_fp_filters" value="D*SMA*"/>
+      <sheetpath names="/INPUT_PROTECTION/" tstamps="/8e8506c2-5ba1-5032-aba2-45f7a37520ac/"/>
+      <tstamps>7b65e22a-8050-5fca-97da-648026a5612f</tstamps>
+    </comp>
+    <comp ref="F1">
+      <value>2A 0466002.NR</value>
+      <footprint>Fuse:Fuse_1206_3216Metric</footprint>
+      <datasheet>https://www.littelfuse.com/products/fuses/surface-mount-fuses/thin-film-chip-fuses/466</datasheet>
+      <description>Fuse</description>
+      <fields>
+        <field name="Manufacturer">Littelfuse</field>
+        <field name="MPN">0466002.NR</field>
+        <field name="Spec">2 A, 63 V AC/DC, very fast-acting thin-film chip fuse, 1206</field>
+        <field name="Footprint">Fuse:Fuse_1206_3216Metric</field>
+        <field name="Datasheet">https://www.littelfuse.com/products/fuses/surface-mount-fuses/thin-film-chip-fuses/466</field>
+        <field name="Description">Fuse</field>
+      </fields>
+      <libsource lib="Device" part="Fuse" description="Fuse"/>
+      <property name="Manufacturer" value="Littelfuse"/>
+      <property name="MPN" value="0466002.NR"/>
+      <property name="Spec" value="2 A, 63 V AC/DC, very fast-acting thin-film chip fuse, 1206"/>
+      <property name="Sheetname" value="INPUT_PROTECTION"/>
+      <property name="Sheetfile" value="02_INPUT_PROTECTION.kicad_sch"/>
+      <property name="ki_keywords" value="fuse"/>
+      <property name="ki_fp_filters" value="*Fuse*"/>
+      <sheetpath names="/INPUT_PROTECTION/" tstamps="/8e8506c2-5ba1-5032-aba2-45f7a37520ac/"/>
+      <tstamps>89993779-cdae-545e-b236-d0f80920b215</tstamps>
+    </comp>
+    <comp ref="Q1">
+      <value>DMP3099L</value>
+      <footprint>Package_TO_SOT_SMD:SOT-23</footprint>
+      <datasheet>https://www.diodes.com/assets/Datasheets/DMP3099L.pdf</datasheet>
+      <description>-3.8A Id, -30V Vds, P-Channel MOSFET, SOT-23</description>
+      <fields>
+        <field name="Manufacturer">Diodes Inc.</field>
+        <field name="MPN">DMP3099L-7</field>
+        <field name="Spec">P-ch MOSFET, VDS -30 V, VGS +/-20 V, ID -3.8 A, RDS(on) 65 mOhm @ -10 V, SOT-23</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.diodes.com/assets/Datasheets/DMP3099L.pdf</field>
+        <field name="Description">-3.8A Id, -30V Vds, P-Channel MOSFET, SOT-23</field>
+      </fields>
+      <libsource lib="Transistor_FET" part="DMP3099L" description="-3.8A Id, -30V Vds, P-Channel MOSFET, SOT-23"/>
+      <property name="Manufacturer" value="Diodes Inc."/>
+      <property name="MPN" value="DMP3099L-7"/>
+      <property name="Spec" value="P-ch MOSFET, VDS -30 V, VGS +/-20 V, ID -3.8 A, RDS(on) 65 mOhm @ -10 V, SOT-23"/>
+      <property name="Sheetname" value="INPUT_PROTECTION"/>
+      <property name="Sheetfile" value="02_INPUT_PROTECTION.kicad_sch"/>
+      <property name="ki_keywords" value="P-Channel MOSFET"/>
+      <property name="ki_fp_filters" value="SOT?23*"/>
+      <sheetpath names="/INPUT_PROTECTION/" tstamps="/8e8506c2-5ba1-5032-aba2-45f7a37520ac/"/>
+      <tstamps>fcc82a77-2264-54bd-9d86-048bfae4db86</tstamps>
+    </comp>
+    <comp ref="R1">
+      <value>10k</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Spec">10 kOhm 1% 0.1 W 0603</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Spec" value="10 kOhm 1% 0.1 W 0603"/>
+      <property name="Sheetname" value="INPUT_PROTECTION"/>
+      <property name="Sheetfile" value="02_INPUT_PROTECTION.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/INPUT_PROTECTION/" tstamps="/8e8506c2-5ba1-5032-aba2-45f7a37520ac/"/>
+      <tstamps>58f22d8f-ccf2-5d22-87d2-bf81efe8277c</tstamps>
+    </comp>
+    <comp ref="TP1">
+      <value>VIN_PROTECTED</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="Spec">1.5 mm round SMD test pad (no part)</field>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Spec" value="1.5 mm round SMD test pad (no part)"/>
+      <property name="Sheetname" value="INPUT_PROTECTION"/>
+      <property name="Sheetfile" value="02_INPUT_PROTECTION.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/INPUT_PROTECTION/" tstamps="/8e8506c2-5ba1-5032-aba2-45f7a37520ac/"/>
+      <tstamps>18affd9f-3caa-5e70-8e0e-d35edd697bfa</tstamps>
+    </comp>
+    <comp ref="C7">
+      <value>10uF 25V</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <description>Ceramic capacitor</description>
+      <fields>
+        <field name="Spec">10uF 25V X7R 1206</field>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Ceramic capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Spec" value="10uF 25V X7R 1206"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="VOLTAGE_REGULATION"/>
+      <property name="Sheetfile" value="03_VOLTAGE_REGULATION.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/VOLTAGE_REGULATION/" tstamps="/61321875-29ab-51e7-9da3-32f824cf0a02/"/>
+      <tstamps>cbc2c37d-d4a5-5f7f-9735-04742d87b900</tstamps>
+    </comp>
+    <comp ref="C8">
+      <value>100nF 50V</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Ceramic capacitor</description>
+      <fields>
+        <field name="Spec">100nF 50V X7R 0603</field>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Ceramic capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Spec" value="100nF 50V X7R 0603"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="VOLTAGE_REGULATION"/>
+      <property name="Sheetfile" value="03_VOLTAGE_REGULATION.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/VOLTAGE_REGULATION/" tstamps="/61321875-29ab-51e7-9da3-32f824cf0a02/"/>
+      <tstamps>91f134ef-6b05-5d41-a958-5c9a53d524d5</tstamps>
+    </comp>
+    <comp ref="C9">
+      <value>22uF 10V tant.</value>
+      <footprint>Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B</footprint>
+      <description>Tantalum capacitor</description>
+      <fields>
+        <field name="Spec">22uF 10V solid tantalum, case B 3528, ESR 0.3-3 Ohm (meets LM2937 0.01-3 Ohm and LM1117 0.3-22 Ohm)</field>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B</field>
+        <field name="Datasheet"/>
+        <field name="Description">Tantalum capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="Spec" value="22uF 10V solid tantalum, case B 3528, ESR 0.3-3 Ohm (meets LM2937 0.01-3 Ohm and LM1117 0.3-22 Ohm)"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="VOLTAGE_REGULATION"/>
+      <property name="Sheetfile" value="03_VOLTAGE_REGULATION.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/VOLTAGE_REGULATION/" tstamps="/61321875-29ab-51e7-9da3-32f824cf0a02/"/>
+      <tstamps>90ac8114-b630-53be-894d-e47ad606548e</tstamps>
+    </comp>
+    <comp ref="C10">
+      <value>10uF 25V</value>
+      <footprint>Capacitor_SMD:C_1206_3216Metric</footprint>
+      <description>Ceramic capacitor</description>
+      <fields>
+        <field name="Spec">10uF 25V X7R 1206</field>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_SMD:C_1206_3216Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Ceramic capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Spec" value="10uF 25V X7R 1206"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="VOLTAGE_REGULATION"/>
+      <property name="Sheetfile" value="03_VOLTAGE_REGULATION.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/VOLTAGE_REGULATION/" tstamps="/61321875-29ab-51e7-9da3-32f824cf0a02/"/>
+      <tstamps>d5bceea6-eeae-5fe8-bf49-908f64a6faee</tstamps>
+    </comp>
+    <comp ref="C11">
+      <value>100nF 50V</value>
+      <footprint>Capacitor_SMD:C_0603_1608Metric</footprint>
+      <description>Ceramic capacitor</description>
+      <fields>
+        <field name="Spec">100nF 50V X7R 0603</field>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_SMD:C_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Ceramic capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C" description="Unpolarized capacitor"/>
+      <property name="Spec" value="100nF 50V X7R 0603"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="VOLTAGE_REGULATION"/>
+      <property name="Sheetfile" value="03_VOLTAGE_REGULATION.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="C_*"/>
+      <sheetpath names="/VOLTAGE_REGULATION/" tstamps="/61321875-29ab-51e7-9da3-32f824cf0a02/"/>
+      <tstamps>9937ecb8-6e02-53ee-82ce-fafcf1108631</tstamps>
+    </comp>
+    <comp ref="C12">
+      <value>22uF 10V tant.</value>
+      <footprint>Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B</footprint>
+      <description>Tantalum capacitor</description>
+      <fields>
+        <field name="Spec">22uF 10V solid tantalum, case B 3528, ESR 0.3-3 Ohm (meets LM2937 0.01-3 Ohm and LM1117 0.3-22 Ohm)</field>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B</field>
+        <field name="Datasheet"/>
+        <field name="Description">Tantalum capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="Spec" value="22uF 10V solid tantalum, case B 3528, ESR 0.3-3 Ohm (meets LM2937 0.01-3 Ohm and LM1117 0.3-22 Ohm)"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="VOLTAGE_REGULATION"/>
+      <property name="Sheetfile" value="03_VOLTAGE_REGULATION.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/VOLTAGE_REGULATION/" tstamps="/61321875-29ab-51e7-9da3-32f824cf0a02/"/>
+      <tstamps>85cbf965-fe2d-5e5c-b4b6-bb4da4749cb1</tstamps>
+    </comp>
+    <comp ref="TP2">
+      <value>+5V_MAIN</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="Spec">1.5 mm round SMD test pad (no part)</field>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Spec" value="1.5 mm round SMD test pad (no part)"/>
+      <property name="Sheetname" value="VOLTAGE_REGULATION"/>
+      <property name="Sheetfile" value="03_VOLTAGE_REGULATION.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/VOLTAGE_REGULATION/" tstamps="/61321875-29ab-51e7-9da3-32f824cf0a02/"/>
+      <tstamps>1f93c809-b02a-5214-b781-12e954e4e45c</tstamps>
+    </comp>
+    <comp ref="TP3">
+      <value>+3V3_MAIN</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="Spec">1.5 mm round SMD test pad (no part)</field>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Spec" value="1.5 mm round SMD test pad (no part)"/>
+      <property name="Sheetname" value="VOLTAGE_REGULATION"/>
+      <property name="Sheetfile" value="03_VOLTAGE_REGULATION.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/VOLTAGE_REGULATION/" tstamps="/61321875-29ab-51e7-9da3-32f824cf0a02/"/>
+      <tstamps>92e4ee3c-01c2-5d2b-b78f-7f82fbb9aa50</tstamps>
+    </comp>
+    <comp ref="U1">
+      <value>LM2937IMP-5.0</value>
+      <footprint>Package_TO_SOT_SMD:SOT-223-3_TabPin2</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/lm2937.pdf</datasheet>
+      <description>500-mA Low Dropout Regulator, SOT-223</description>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">LM2937IMP-5.0/NOPB</field>
+        <field name="Spec">5.0 V LDO, 400 mA max (SOT-223), VIN 26 V max, dropout 0.5 V typ / 1 V max</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-223-3_TabPin2</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/lm2937.pdf</field>
+        <field name="Description">500-mA Low Dropout Regulator, SOT-223</field>
+      </fields>
+      <libsource lib="Regulator_Linear" part="LM2937xMP" description="500-mA Low Dropout Regulator, SOT-223"/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="LM2937IMP-5.0/NOPB"/>
+      <property name="Spec" value="5.0 V LDO, 400 mA max (SOT-223), VIN 26 V max, dropout 0.5 V typ / 1 V max"/>
+      <property name="Sheetname" value="VOLTAGE_REGULATION"/>
+      <property name="Sheetfile" value="03_VOLTAGE_REGULATION.kicad_sch"/>
+      <property name="ki_keywords" value="Voltage Regulator Low Dropuout Positive LDO"/>
+      <property name="ki_fp_filters" value="SOT?223*"/>
+      <sheetpath names="/VOLTAGE_REGULATION/" tstamps="/61321875-29ab-51e7-9da3-32f824cf0a02/"/>
+      <tstamps>a11a23a0-e559-591f-89e8-19e998b28c98</tstamps>
+    </comp>
+    <comp ref="U2">
+      <value>LM1117IMP-3.3</value>
+      <footprint>Package_TO_SOT_SMD:SOT-223-3_TabPin2</footprint>
+      <datasheet>https://www.ti.com/lit/ds/symlink/lm1117.pdf</datasheet>
+      <description>800mA Low-Dropout Linear Regulator, 3.3V fixed output, SOT-223</description>
+      <fields>
+        <field name="Manufacturer">Texas Instruments</field>
+        <field name="MPN">LM1117IMP-3.3/NOPB</field>
+        <field name="Spec">3.3 V LDO, 800 mA, VIN 15 V rec. / 20 V abs max, dropout 1.2 V max @ 800 mA</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-223-3_TabPin2</field>
+        <field name="Datasheet">https://www.ti.com/lit/ds/symlink/lm1117.pdf</field>
+        <field name="Description">800mA Low-Dropout Linear Regulator, 3.3V fixed output, SOT-223</field>
+      </fields>
+      <libsource lib="Regulator_Linear" part="LM1117MP-3.3" description="800mA Low-Dropout Linear Regulator, 3.3V fixed output, SOT-223"/>
+      <property name="Manufacturer" value="Texas Instruments"/>
+      <property name="MPN" value="LM1117IMP-3.3/NOPB"/>
+      <property name="Spec" value="3.3 V LDO, 800 mA, VIN 15 V rec. / 20 V abs max, dropout 1.2 V max @ 800 mA"/>
+      <property name="Sheetname" value="VOLTAGE_REGULATION"/>
+      <property name="Sheetfile" value="03_VOLTAGE_REGULATION.kicad_sch"/>
+      <property name="ki_keywords" value="linear regulator ldo fixed positive"/>
+      <property name="ki_fp_filters" value="SOT?223*"/>
+      <sheetpath names="/VOLTAGE_REGULATION/" tstamps="/61321875-29ab-51e7-9da3-32f824cf0a02/"/>
+      <tstamps>6718a4f3-5495-5d98-953e-e48ae081b39f</tstamps>
+    </comp>
+    <comp ref="C13">
+      <value>10uF 10V tant.</value>
+      <footprint>Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B</footprint>
+      <description>Tantalum capacitor</description>
+      <fields>
+        <field name="Spec">10uF 10V tantalum case B 3528</field>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B</field>
+        <field name="Datasheet"/>
+        <field name="Description">Tantalum capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="Spec" value="10uF 10V tantalum case B 3528"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="POWER_DISTRIBUTION"/>
+      <property name="Sheetfile" value="04_POWER_DISTRIBUTION.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/POWER_DISTRIBUTION/" tstamps="/d8ca5f83-57ae-5ba9-b07c-d4c5dd50bcd9/"/>
+      <tstamps>e1e4b608-565e-5e7b-b47c-447b5985a121</tstamps>
+    </comp>
+    <comp ref="C14">
+      <value>10uF 10V tant.</value>
+      <footprint>Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B</footprint>
+      <description>Tantalum capacitor</description>
+      <fields>
+        <field name="Spec">10uF 10V tantalum case B 3528</field>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B</field>
+        <field name="Datasheet"/>
+        <field name="Description">Tantalum capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="Spec" value="10uF 10V tantalum case B 3528"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="POWER_DISTRIBUTION"/>
+      <property name="Sheetfile" value="04_POWER_DISTRIBUTION.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/POWER_DISTRIBUTION/" tstamps="/d8ca5f83-57ae-5ba9-b07c-d4c5dd50bcd9/"/>
+      <tstamps>bfa7699a-af6a-592b-b3a9-c0aae05bf18e</tstamps>
+    </comp>
+    <comp ref="C15">
+      <value>10uF 10V tant.</value>
+      <footprint>Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B</footprint>
+      <description>Tantalum capacitor</description>
+      <fields>
+        <field name="Spec">10uF 10V tantalum case B 3528</field>
+        <field name="MPN"/>
+        <field name="Footprint">Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B</field>
+        <field name="Datasheet"/>
+        <field name="Description">Tantalum capacitor</field>
+      </fields>
+      <libsource lib="Device" part="C_Polarized" description="Polarized capacitor"/>
+      <property name="Spec" value="10uF 10V tantalum case B 3528"/>
+      <property name="MPN" value=""/>
+      <property name="Sheetname" value="POWER_DISTRIBUTION"/>
+      <property name="Sheetfile" value="04_POWER_DISTRIBUTION.kicad_sch"/>
+      <property name="ki_keywords" value="cap capacitor"/>
+      <property name="ki_fp_filters" value="CP_*"/>
+      <sheetpath names="/POWER_DISTRIBUTION/" tstamps="/d8ca5f83-57ae-5ba9-b07c-d4c5dd50bcd9/"/>
+      <tstamps>26b54833-6ae1-5797-a0f6-5a39dfbd542a</tstamps>
+    </comp>
+    <comp ref="D4">
+      <value>GREEN</value>
+      <footprint>LED_SMD:LED_0805_2012Metric</footprint>
+      <datasheet>https://www.kingbrightusa.com/images/catalog/SPEC/APT2012SGC.pdf</datasheet>
+      <description>Light emitting diode</description>
+      <fields>
+        <field name="Manufacturer">Kingbright</field>
+        <field name="MPN">APT2012SGC</field>
+        <field name="Spec">Green GaP LED 0805, VF 2.2 V typ @ 20 mA, IF(max) 25 mA</field>
+        <field name="Footprint">LED_SMD:LED_0805_2012Metric</field>
+        <field name="Datasheet">https://www.kingbrightusa.com/images/catalog/SPEC/APT2012SGC.pdf</field>
+        <field name="Description">Light emitting diode</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="Manufacturer" value="Kingbright"/>
+      <property name="MPN" value="APT2012SGC"/>
+      <property name="Spec" value="Green GaP LED 0805, VF 2.2 V typ @ 20 mA, IF(max) 25 mA"/>
+      <property name="Sheetname" value="POWER_DISTRIBUTION"/>
+      <property name="Sheetfile" value="04_POWER_DISTRIBUTION.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/POWER_DISTRIBUTION/" tstamps="/d8ca5f83-57ae-5ba9-b07c-d4c5dd50bcd9/"/>
+      <tstamps>b8125545-7cbb-5a61-abf8-26a14db4a61b</tstamps>
+    </comp>
+    <comp ref="D5">
+      <value>GREEN</value>
+      <footprint>LED_SMD:LED_0805_2012Metric</footprint>
+      <datasheet>https://www.kingbrightusa.com/images/catalog/SPEC/APT2012SGC.pdf</datasheet>
+      <description>Light emitting diode</description>
+      <fields>
+        <field name="Manufacturer">Kingbright</field>
+        <field name="MPN">APT2012SGC</field>
+        <field name="Spec">Green GaP LED 0805, VF 2.2 V typ @ 20 mA, IF(max) 25 mA</field>
+        <field name="Footprint">LED_SMD:LED_0805_2012Metric</field>
+        <field name="Datasheet">https://www.kingbrightusa.com/images/catalog/SPEC/APT2012SGC.pdf</field>
+        <field name="Description">Light emitting diode</field>
+      </fields>
+      <libsource lib="Device" part="LED" description="Light emitting diode"/>
+      <property name="Manufacturer" value="Kingbright"/>
+      <property name="MPN" value="APT2012SGC"/>
+      <property name="Spec" value="Green GaP LED 0805, VF 2.2 V typ @ 20 mA, IF(max) 25 mA"/>
+      <property name="Sheetname" value="POWER_DISTRIBUTION"/>
+      <property name="Sheetfile" value="04_POWER_DISTRIBUTION.kicad_sch"/>
+      <property name="ki_keywords" value="LED diode"/>
+      <property name="ki_fp_filters" value="LED* LED_SMD:* LED_THT:*"/>
+      <sheetpath names="/POWER_DISTRIBUTION/" tstamps="/d8ca5f83-57ae-5ba9-b07c-d4c5dd50bcd9/"/>
+      <tstamps>182926fe-e531-5835-b8c9-07cdeb5f54cf</tstamps>
+    </comp>
+    <comp ref="J3">
+      <value>PAYLOAD_5V</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <datasheet>https://www.jst-mfg.com/product/pdf/eng/eXH.pdf</datasheet>
+      <description>Payload 5 V output: pin 1 = +5V_MAIN, pin 2 = GND</description>
+      <fields>
+        <field name="MPN">JST B2B-XH-A (header) / XHP-2 (housing)</field>
+        <field name="Manufacturer">JST</field>
+        <field name="Spec">2-pin 2.50 mm pitch, 3 A / 250 V AC/DC</field>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet">https://www.jst-mfg.com/product/pdf/eng/eXH.pdf</field>
+        <field name="Description">Payload 5 V output: pin 1 = +5V_MAIN, pin 2 = GND</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="JST B2B-XH-A (header) / XHP-2 (housing)"/>
+      <property name="Manufacturer" value="JST"/>
+      <property name="Spec" value="2-pin 2.50 mm pitch, 3 A / 250 V AC/DC"/>
+      <property name="Sheetname" value="POWER_DISTRIBUTION"/>
+      <property name="Sheetfile" value="04_POWER_DISTRIBUTION.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/POWER_DISTRIBUTION/" tstamps="/d8ca5f83-57ae-5ba9-b07c-d4c5dd50bcd9/"/>
+      <tstamps>a968ecfe-b1e4-5c3c-9610-d9c541555703</tstamps>
+    </comp>
+    <comp ref="J4">
+      <value>OBC_3V3</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <datasheet>https://www.jst-mfg.com/product/pdf/eng/eXH.pdf</datasheet>
+      <description>Onboard computer 3.3 V output: pin 1 = +3V3_MAIN, pin 2 = GND</description>
+      <fields>
+        <field name="MPN">JST B2B-XH-A (header) / XHP-2 (housing)</field>
+        <field name="Manufacturer">JST</field>
+        <field name="Spec">2-pin 2.50 mm pitch, 3 A / 250 V AC/DC</field>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet">https://www.jst-mfg.com/product/pdf/eng/eXH.pdf</field>
+        <field name="Description">Onboard computer 3.3 V output: pin 1 = +3V3_MAIN, pin 2 = GND</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="JST B2B-XH-A (header) / XHP-2 (housing)"/>
+      <property name="Manufacturer" value="JST"/>
+      <property name="Spec" value="2-pin 2.50 mm pitch, 3 A / 250 V AC/DC"/>
+      <property name="Sheetname" value="POWER_DISTRIBUTION"/>
+      <property name="Sheetfile" value="04_POWER_DISTRIBUTION.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/POWER_DISTRIBUTION/" tstamps="/d8ca5f83-57ae-5ba9-b07c-d4c5dd50bcd9/"/>
+      <tstamps>9b2902a4-82cf-528b-acd4-ff908fe1773b</tstamps>
+    </comp>
+    <comp ref="J5">
+      <value>SENSOR_3V3</value>
+      <footprint>Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</footprint>
+      <datasheet>https://www.jst-mfg.com/product/pdf/eng/eXH.pdf</datasheet>
+      <description>Sensor 3.3 V output: pin 1 = +3V3_MAIN, pin 2 = GND</description>
+      <fields>
+        <field name="MPN">JST B2B-XH-A (header) / XHP-2 (housing)</field>
+        <field name="Manufacturer">JST</field>
+        <field name="Spec">2-pin 2.50 mm pitch, 3 A / 250 V AC/DC</field>
+        <field name="Footprint">Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical</field>
+        <field name="Datasheet">https://www.jst-mfg.com/product/pdf/eng/eXH.pdf</field>
+        <field name="Description">Sensor 3.3 V output: pin 1 = +3V3_MAIN, pin 2 = GND</field>
+      </fields>
+      <libsource lib="Connector_Generic" part="Conn_01x02" description="Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"/>
+      <property name="MPN" value="JST B2B-XH-A (header) / XHP-2 (housing)"/>
+      <property name="Manufacturer" value="JST"/>
+      <property name="Spec" value="2-pin 2.50 mm pitch, 3 A / 250 V AC/DC"/>
+      <property name="Sheetname" value="POWER_DISTRIBUTION"/>
+      <property name="Sheetfile" value="04_POWER_DISTRIBUTION.kicad_sch"/>
+      <property name="ki_keywords" value="connector"/>
+      <property name="ki_fp_filters" value="Connector*:*_1x??_*"/>
+      <sheetpath names="/POWER_DISTRIBUTION/" tstamps="/d8ca5f83-57ae-5ba9-b07c-d4c5dd50bcd9/"/>
+      <tstamps>3aa459a8-70cd-5e0c-80e1-a3b23ea7d760</tstamps>
+    </comp>
+    <comp ref="R2">
+      <value>1k5</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Spec">1.5 kOhm 1% 0603: (5.0-1.9) V / 1.5k = 2.1 mA</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Spec" value="1.5 kOhm 1% 0603: (5.0-1.9) V / 1.5k = 2.1 mA"/>
+      <property name="Sheetname" value="POWER_DISTRIBUTION"/>
+      <property name="Sheetfile" value="04_POWER_DISTRIBUTION.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/POWER_DISTRIBUTION/" tstamps="/d8ca5f83-57ae-5ba9-b07c-d4c5dd50bcd9/"/>
+      <tstamps>145503d0-cbf0-5059-898a-91fe5ad415bc</tstamps>
+    </comp>
+    <comp ref="R3">
+      <value>680</value>
+      <footprint>Resistor_SMD:R_0603_1608Metric</footprint>
+      <description>Resistor</description>
+      <fields>
+        <field name="Spec">680 Ohm 1% 0603: (3.3-1.9) V / 680 = 2.1 mA</field>
+        <field name="Footprint">Resistor_SMD:R_0603_1608Metric</field>
+        <field name="Datasheet"/>
+        <field name="Description">Resistor</field>
+      </fields>
+      <libsource lib="Device" part="R" description="Resistor"/>
+      <property name="Spec" value="680 Ohm 1% 0603: (3.3-1.9) V / 680 = 2.1 mA"/>
+      <property name="Sheetname" value="POWER_DISTRIBUTION"/>
+      <property name="Sheetfile" value="04_POWER_DISTRIBUTION.kicad_sch"/>
+      <property name="ki_keywords" value="R res resistor"/>
+      <property name="ki_fp_filters" value="R_*"/>
+      <sheetpath names="/POWER_DISTRIBUTION/" tstamps="/d8ca5f83-57ae-5ba9-b07c-d4c5dd50bcd9/"/>
+      <tstamps>d10428bc-e70b-590c-8e80-9e89a5fc9f3c</tstamps>
+    </comp>
+    <comp ref="TP4">
+      <value>GND</value>
+      <footprint>TestPoint:TestPoint_Pad_D1.5mm</footprint>
+      <description>test point</description>
+      <fields>
+        <field name="Spec">1.5 mm round SMD test pad (no part)</field>
+        <field name="Footprint">TestPoint:TestPoint_Pad_D1.5mm</field>
+        <field name="Datasheet"/>
+        <field name="Description">test point</field>
+      </fields>
+      <libsource lib="Connector" part="TestPoint" description="test point"/>
+      <property name="Spec" value="1.5 mm round SMD test pad (no part)"/>
+      <property name="Sheetname" value="POWER_DISTRIBUTION"/>
+      <property name="Sheetfile" value="04_POWER_DISTRIBUTION.kicad_sch"/>
+      <property name="ki_keywords" value="test point tp"/>
+      <property name="ki_fp_filters" value="Pin* Test*"/>
+      <sheetpath names="/POWER_DISTRIBUTION/" tstamps="/d8ca5f83-57ae-5ba9-b07c-d4c5dd50bcd9/"/>
+      <tstamps>23d8e68a-609e-5eb1-aa32-7a35614e278e</tstamps>
+    </comp>
+  </components>
+  <libparts>
+    <libpart lib="Connector" part="TestPoint">
+      <description>test point</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Pin*</fp>
+        <fp>Test*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">TP</field>
+        <field name="Value">TestPoint</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">test point</field>
+      </fields>
+      <pins>
+        <pin num="1" name="1" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Connector_Generic" part="Conn_01x02">
+      <description>Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>Connector*:*_1x??_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">J</field>
+        <field name="Value">Conn_01x02</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="Pin_1" type="passive"/>
+        <pin num="2" name="Pin_2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C">
+      <description>Unpolarized capacitor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>C_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Unpolarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="C_Polarized">
+      <description>Polarized capacitor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>CP_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">C</field>
+        <field name="Value">C_Polarized</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Polarized capacitor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="Fuse">
+      <description>Fuse</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>*Fuse*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">F</field>
+        <field name="Value">Fuse</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Fuse</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="LED">
+      <description>Light emitting diode</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>LED*</fp>
+        <fp>LED_SMD:*</fp>
+        <fp>LED_THT:*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">LED</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Light emitting diode</field>
+        <field name="Sim.Pins">1=K 2=A</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Device" part="R">
+      <description>Resistor</description>
+      <docs>~</docs>
+      <footprints>
+        <fp>R_*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">R</field>
+        <field name="Value">R</field>
+        <field name="Footprint"/>
+        <field name="Datasheet">~</field>
+        <field name="Description">Resistor</field>
+      </fields>
+      <pins>
+        <pin num="1" name="" type="passive"/>
+        <pin num="2" name="" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Diode" part="SMAJ10A">
+      <description>400W unidirectional Transient Voltage Suppressor, 10.0Vr, SMA(DO-214AC)</description>
+      <docs>https://www.littelfuse.com/media?resourcetype=datasheets&amp;itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&amp;filename=smaj-datasheet</docs>
+      <footprints>
+        <fp>D*SMA*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">SMAJ10A</field>
+        <field name="Footprint">Diode_SMD:D_SMA</field>
+        <field name="Datasheet">https://www.littelfuse.com/media?resourcetype=datasheets&amp;itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&amp;filename=smaj-datasheet</field>
+        <field name="Description">400W unidirectional Transient Voltage Suppressor, 10.0Vr, SMA(DO-214AC)</field>
+      </fields>
+      <pins>
+        <pin num="1" name="A1" type="passive"/>
+        <pin num="2" name="A2" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Diode" part="SS34">
+      <description>40V 3A Schottky Diode, SMA</description>
+      <docs>https://www.vishay.com/docs/88751/ss32.pdf</docs>
+      <footprints>
+        <fp>D*SMA*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">D</field>
+        <field name="Value">SS34</field>
+        <field name="Footprint">Diode_SMD:D_SMA</field>
+        <field name="Datasheet">https://www.vishay.com/docs/88751/ss32.pdf</field>
+        <field name="Description">40V 3A Schottky Diode, SMA</field>
+      </fields>
+      <pins>
+        <pin num="1" name="K" type="passive"/>
+        <pin num="2" name="A" type="passive"/>
+      </pins>
+    </libpart>
+    <libpart lib="Regulator_Linear" part="LM1117MP-3.3">
+      <description>800mA Low-Dropout Linear Regulator, 3.3V fixed output, SOT-223</description>
+      <docs>http://www.ti.com/lit/ds/symlink/lm1117.pdf</docs>
+      <footprints>
+        <fp>SOT?223*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">LM1117MP-3.3</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-223-3_TabPin2</field>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/lm1117.pdf</field>
+        <field name="Description">800mA Low-Dropout Linear Regulator, 3.3V fixed output, SOT-223</field>
+      </fields>
+      <pins>
+        <pin num="1" name="GND" type="power_in"/>
+        <pin num="2" name="VO" type="power_out"/>
+        <pin num="3" name="VI" type="power_in"/>
+      </pins>
+    </libpart>
+    <libpart lib="Regulator_Linear" part="LM2937xMP">
+      <description>500-mA Low Dropout Regulator, SOT-223</description>
+      <docs>http://www.ti.com/lit/ds/symlink/lm2937.pdf</docs>
+      <footprints>
+        <fp>SOT?223*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">U</field>
+        <field name="Value">LM2937xMP</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-223-3_TabPin2</field>
+        <field name="Datasheet">http://www.ti.com/lit/ds/symlink/lm2937.pdf</field>
+        <field name="Description">500-mA Low Dropout Regulator, SOT-223</field>
+      </fields>
+      <pins>
+        <pin num="1" name="VI" type="power_in"/>
+        <pin num="2" name="GND" type="power_in"/>
+        <pin num="3" name="VO" type="power_out"/>
+      </pins>
+    </libpart>
+    <libpart lib="Transistor_FET" part="DMP3099L">
+      <description>-3.8A Id, -30V Vds, P-Channel MOSFET, SOT-23</description>
+      <docs>https://www.diodes.com/assets/Datasheets/DMP3099L.pdf</docs>
+      <footprints>
+        <fp>SOT?23*</fp>
+      </footprints>
+      <fields>
+        <field name="Reference">Q</field>
+        <field name="Value">DMP3099L</field>
+        <field name="Footprint">Package_TO_SOT_SMD:SOT-23</field>
+        <field name="Datasheet">https://www.diodes.com/assets/Datasheets/DMP3099L.pdf</field>
+        <field name="Description">-3.8A Id, -30V Vds, P-Channel MOSFET, SOT-23</field>
+      </fields>
+      <pins>
+        <pin num="1" name="G" type="input"/>
+        <pin num="2" name="S" type="passive"/>
+        <pin num="3" name="D" type="passive"/>
+      </pins>
+    </libpart>
+  </libparts>
+  <libraries>
+    <library logical="Connector">
+      <uri>C:\Program Files\KiCad\9.0\share\kicad\symbols\/Connector.kicad_sym</uri>
+    </library>
+    <library logical="Connector_Generic">
+      <uri>C:\Program Files\KiCad\9.0\share\kicad\symbols\/Connector_Generic.kicad_sym</uri>
+    </library>
+    <library logical="Device">
+      <uri>C:\Program Files\KiCad\9.0\share\kicad\symbols\/Device.kicad_sym</uri>
+    </library>
+    <library logical="Diode">
+      <uri>C:\Program Files\KiCad\9.0\share\kicad\symbols\/Diode.kicad_sym</uri>
+    </library>
+    <library logical="Regulator_Linear">
+      <uri>C:\Program Files\KiCad\9.0\share\kicad\symbols\/Regulator_Linear.kicad_sym</uri>
+    </library>
+    <library logical="Transistor_FET">
+      <uri>C:\Program Files\KiCad\9.0\share\kicad\symbols\/Transistor_FET.kicad_sym</uri>
+    </library>
+  </libraries>
+  <nets>
+    <net code="1" name="/+3V3_MAIN" class="Default">
+      <node ref="C12" pin="1" pintype="passive"/>
+      <node ref="C14" pin="1" pintype="passive"/>
+      <node ref="C15" pin="1" pintype="passive"/>
+      <node ref="J4" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="J5" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="R3" pin="1" pintype="passive"/>
+      <node ref="TP3" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U2" pin="2" pinfunction="VO" pintype="power_out"/>
+    </net>
+    <net code="2" name="/+5V_MAIN" class="Default">
+      <node ref="C13" pin="1" pintype="passive"/>
+      <node ref="C9" pin="1" pintype="passive"/>
+      <node ref="J3" pin="1" pinfunction="Pin_1" pintype="passive"/>
+      <node ref="R2" pin="1" pintype="passive"/>
+      <node ref="TP2" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="3" pinfunction="VO" pintype="power_out"/>
+    </net>
+    <net code="3" name="/INPUT_PROTECTION/VIN_FUSED" class="Default">
+      <node ref="D3" pin="1" pinfunction="A1" pintype="passive"/>
+      <node ref="F1" pin="2" pintype="passive"/>
+      <node ref="Q1" pin="3" pinfunction="D" pintype="passive"/>
+    </net>
+    <net code="4" name="/POWER_INPUT/BATTERY_IN" class="Default">
+      <node ref="C3" pin="1" pintype="passive"/>
+      <node ref="C4" pin="1" pintype="passive"/>
+      <node ref="D2" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="J2" pin="1" pinfunction="Pin_1" pintype="passive"/>
+    </net>
+    <net code="5" name="/POWER_INPUT/SOLAR_IN" class="Default">
+      <node ref="C1" pin="1" pintype="passive"/>
+      <node ref="C2" pin="1" pintype="passive"/>
+      <node ref="D1" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="J1" pin="1" pinfunction="Pin_1" pintype="passive"/>
+    </net>
+    <net code="6" name="/VIN_MAIN" class="Default">
+      <node ref="D1" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="D2" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="F1" pin="1" pintype="passive"/>
+    </net>
+    <net code="7" name="/VIN_PROTECTED" class="Default">
+      <node ref="C10" pin="1" pintype="passive"/>
+      <node ref="C11" pin="1" pintype="passive"/>
+      <node ref="C5" pin="1" pintype="passive"/>
+      <node ref="C6" pin="1" pintype="passive"/>
+      <node ref="C7" pin="1" pintype="passive"/>
+      <node ref="C8" pin="1" pintype="passive"/>
+      <node ref="Q1" pin="2" pinfunction="S" pintype="passive"/>
+      <node ref="TP1" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="1" pinfunction="VI" pintype="power_in"/>
+      <node ref="U2" pin="3" pinfunction="VI" pintype="power_in"/>
+    </net>
+    <net code="8" name="GND" class="Default">
+      <node ref="C1" pin="2" pintype="passive"/>
+      <node ref="C10" pin="2" pintype="passive"/>
+      <node ref="C11" pin="2" pintype="passive"/>
+      <node ref="C12" pin="2" pintype="passive"/>
+      <node ref="C13" pin="2" pintype="passive"/>
+      <node ref="C14" pin="2" pintype="passive"/>
+      <node ref="C15" pin="2" pintype="passive"/>
+      <node ref="C2" pin="2" pintype="passive"/>
+      <node ref="C3" pin="2" pintype="passive"/>
+      <node ref="C4" pin="2" pintype="passive"/>
+      <node ref="C5" pin="2" pintype="passive"/>
+      <node ref="C6" pin="2" pintype="passive"/>
+      <node ref="C7" pin="2" pintype="passive"/>
+      <node ref="C8" pin="2" pintype="passive"/>
+      <node ref="C9" pin="2" pintype="passive"/>
+      <node ref="D3" pin="2" pinfunction="A2" pintype="passive"/>
+      <node ref="D4" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="D5" pin="1" pinfunction="K" pintype="passive"/>
+      <node ref="J1" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J2" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J3" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J4" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="J5" pin="2" pinfunction="Pin_2" pintype="passive"/>
+      <node ref="R1" pin="2" pintype="passive"/>
+      <node ref="TP4" pin="1" pinfunction="1" pintype="passive"/>
+      <node ref="U1" pin="2" pinfunction="GND" pintype="power_in"/>
+      <node ref="U2" pin="1" pinfunction="GND" pintype="power_in"/>
+    </net>
+    <net code="9" name="Net-(D4-A)" class="Default">
+      <node ref="D4" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="R2" pin="2" pintype="passive"/>
+    </net>
+    <net code="10" name="Net-(D5-A)" class="Default">
+      <node ref="D5" pin="2" pinfunction="A" pintype="passive"/>
+      <node ref="R3" pin="2" pintype="passive"/>
+    </net>
+    <net code="11" name="Net-(Q1-G)" class="Default">
+      <node ref="Q1" pin="1" pinfunction="G" pintype="input"/>
+      <node ref="R1" pin="1" pintype="passive"/>
+    </net>
+  </nets>
+</export>

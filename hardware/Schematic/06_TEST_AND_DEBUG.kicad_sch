@@ -1,0 +1,761 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "85895b41-479e-55c1-9afd-3d101f4669c1")
+	(paper "A3")
+	(title_block
+		(title "P07 - 06 TEST_AND_DEBUG")
+		(date "2026-12-11")
+		(rev "0.1")
+		(company "Educational bench design - NOT flight qualified, NOT RF tested")
+		(comment 1 "Sheet 06 TEST_AND_DEBUG")
+		(comment 2 "Parent: ROOT (CubeSat_LoRa_Telemetry.kicad_sch)")
+	)
+	(lib_symbols
+		(symbol "Connector:TestPoint"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.762)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "TP"
+				(at 0 6.858 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TestPoint"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 5.08 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "test point"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "test point tp"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Pin* Test*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "TestPoint_0_1"
+				(circle
+					(center 0 3.302)
+					(radius 0.762)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "TestPoint_1_1"
+				(pin passive line
+					(at 0 0 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Connector_Generic:Conn_01x07"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "J"
+				(at 0 10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Conn_01x07"
+				(at 0 -10.16 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "connector"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Connector*:*_1x??_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Conn_01x07_1_1"
+				(rectangle
+					(start -1.27 8.89)
+					(end 1.27 -8.89)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(rectangle
+					(start -1.27 7.747)
+					(end 0 7.493)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 5.207)
+					(end 0 4.953)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 2.667)
+					(end 0 2.413)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 0.127)
+					(end 0 -0.127)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -2.413)
+					(end 0 -2.667)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -4.953)
+					(end 0 -5.207)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start -1.27 -7.493)
+					(end 0 -7.747)
+					(stroke
+						(width 0.1524)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 7.62 0)
+					(length 3.81)
+					(name "Pin_1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 5.08 0)
+					(length 3.81)
+					(name "Pin_2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 2.54 0)
+					(length 3.81)
+					(name "Pin_3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "Pin_4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "Pin_5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "Pin_6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "Pin_7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Mechanical:MountingHole"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board yes)
+			(property "Reference" "H"
+				(at 0 5.08 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "MountingHole"
+				(at 0 3.175 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Mounting Hole without connection"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "mounting hole"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "MountingHole*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "MountingHole_0_1"
+				(circle
+					(center 0 0)
+					(radius 1.27)
+					(stroke
+						(width 1.27)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "power:GND"
+			(power)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 -1.27)
+						(xy 1.27 -1.27)
+						(xy 0 -2.54)
+						(xy -1.27 -1.27)
+						(xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(wire (pts (xy 96.52 58.42) (xy 78.74 58.42)) (stroke (width 0) (type default)) (uuid "6641f5f0-0861-5086-a3d4-ad710c09c1a6"))
+	(wire (pts (xy 96.52 60.96) (xy 93.98 60.96)) (stroke (width 0) (type default)) (uuid "6006ec08-2d42-5dc1-8e06-b756a8561daa"))
+	(wire (pts (xy 96.52 63.5) (xy 93.98 63.5)) (stroke (width 0) (type default)) (uuid "d748b663-c94c-5be5-ad43-95da19955a28"))
+	(wire (pts (xy 96.52 66.04) (xy 93.98 66.04)) (stroke (width 0) (type default)) (uuid "6b972547-b646-56ee-922f-00f329e6f08d"))
+	(wire (pts (xy 96.52 68.58) (xy 93.98 68.58)) (stroke (width 0) (type default)) (uuid "82fc3562-1b13-52f8-824d-c05cd90d6241"))
+	(wire (pts (xy 96.52 71.12) (xy 93.98 71.12)) (stroke (width 0) (type default)) (uuid "c3f032be-59f6-5a85-a25d-37b283215c29"))
+	(wire (pts (xy 96.52 73.66) (xy 93.98 73.66)) (stroke (width 0) (type default)) (uuid "cb7b9050-3995-59c3-bd3c-e59f0ea015b1"))
+	(wire (pts (xy 182.88 50.8) (xy 182.88 53.34)) (stroke (width 0) (type default)) (uuid "0ee47271-18f9-5af4-9738-cf4e0ffb2d50"))
+	(wire (pts (xy 198.12 50.8) (xy 198.12 53.34)) (stroke (width 0) (type default)) (uuid "6bd77ab3-2aa7-5e03-9e44-adf4b7c6ca48"))
+	(wire (pts (xy 213.36 50.8) (xy 213.36 53.34)) (stroke (width 0) (type default)) (uuid "397ff74f-2551-53bc-b23b-c31e85f30bc8"))
+	(wire (pts (xy 228.6 50.8) (xy 228.6 53.34)) (stroke (width 0) (type default)) (uuid "61801015-ada5-533a-97f3-2255592d5cdd"))
+	(wire (pts (xy 243.84 50.8) (xy 243.84 53.34)) (stroke (width 0) (type default)) (uuid "8ba3674c-d248-5c86-8ab1-af7439622a1b"))
+	(rectangle (start 15.24 25.4) (end 165.1 127) (stroke (width 0.254) (type dash) (color 0 72 132 1)) (fill (type none)) (uuid "425897c1-1163-5f59-b32c-f5bc0c0bd6d0"))
+	(rectangle (start 167.64 25.4) (end 381 127) (stroke (width 0.254) (type dash) (color 0 72 132 1)) (fill (type none)) (uuid "5c89cedf-d279-5bda-af1a-3433f3edfdac"))
+	(text "J3 SERVICE HEADER (3.3 V USB-UART adapter, e.g. for configuration)" (exclude_from_sim no) (at 16.51 26.67 0) (effects (font (size 1.5 1.5) (bold yes)) (justify left top)) (uuid "09d1d4ca-5946-5b32-952a-1b1bfd117bc4"))
+	(text "1 GND   2 RADIO_TXD (out of module -> adapter RX)   3 RADIO_RXD (adapter TX -> module)\n4 AUX   5 M0   6 M1   7 3V3_EXT (adapter 3.3 V -> LOGIC_3V3 via D3, not to the radio supply)\nRemove the J4 shunts before driving RADIO_RXD from J3 (no two drivers).\nAdapter must be 3.3 V logic. Radio power still comes from J1." (exclude_from_sim no) (at 17.78 91.44 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "edc1e0fb-5d9e-59cd-b981-4d421882b03e"))
+	(text "SIGNAL TEST POINTS + MOUNTING" (exclude_from_sim no) (at 168.91 26.67 0) (effects (font (size 1.5 1.5) (bold yes)) (justify left top)) (uuid "61bb30c8-9a8f-5ba7-bdfc-564c324bdea4"))
+	(text "TP4 TXD, TP5 RXD, TP6 AUX, TP7 M0, TP8 M1 (scope / logic analyser).\nH1-H4: M3 holes at (4.00, 4.00), (86.17, 4.00), (4.00, 91.89), (86.17, 91.89) mm\nfrom the lower-left board corner - identical to Project 06 (pcbnew evidence)." (exclude_from_sim no) (at 170.18 104.14 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "c04331ce-a0a4-523f-8544-db7cb60338cc"))
+	(hierarchical_label "RADIO_TXD" (shape input) (at 93.98 60.96 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "cd9b1b0e-b130-57fd-8030-c3ece3bd398f"))
+	(hierarchical_label "RADIO_RXD" (shape passive) (at 93.98 63.5 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "0e6bffe4-2c2b-5bcd-a849-79c477394767"))
+	(hierarchical_label "RADIO_AUX" (shape input) (at 93.98 66.04 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "98f0037b-2445-5a75-850c-1cde6678e1b1"))
+	(hierarchical_label "RADIO_M0" (shape input) (at 93.98 68.58 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "1465348a-def4-5d65-a767-0f9af4cf5f7a"))
+	(hierarchical_label "RADIO_M1" (shape input) (at 93.98 71.12 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "155e02c6-358f-524c-a065-df51791bb103"))
+	(hierarchical_label "3V3_EXT" (shape output) (at 93.98 73.66 180) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "ec0c9235-af5e-575b-adb8-3f388c92be66"))
+	(hierarchical_label "RADIO_TXD" (shape input) (at 182.88 53.34 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "63539859-078b-5bb5-9435-61785526fb79"))
+	(hierarchical_label "RADIO_RXD" (shape passive) (at 198.12 53.34 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "fd88fb9e-c0a6-5ae1-b2e2-874395fb86dd"))
+	(hierarchical_label "RADIO_AUX" (shape input) (at 213.36 53.34 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "f6773331-11a4-576d-9233-e52fd3a41da1"))
+	(hierarchical_label "RADIO_M0" (shape input) (at 228.6 53.34 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "27adcd2d-58ce-5ea7-a8c4-052894ce016e"))
+	(hierarchical_label "RADIO_M1" (shape input) (at 243.84 53.34 270) (fields_autoplaced yes) (effects (font (size 1.27 1.27)) (justify right)) (uuid "3ec469b7-43d9-5dc7-b2ca-90467ab9aaf0"))
+	(symbol (lib_id "Connector_Generic:Conn_01x07") (at 101.6 66.04 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8d5cb678-83f4-5ce3-9a83-b72c58728959")
+		(property "Reference" "J3" (at 99.06 52.07 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "SERVICE" (at 99.06 54.61 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x07_P2.54mm_Vertical" (at 99.06 57.15 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "https://suddendocs.samtec.com/catalog_english/tsw_th.pdf" (at 99.06 57.15 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "Generic connector, single row, 01x07, script generated (kicad-library-utils/schlib/autogen/connector/)" (at 99.06 57.15 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Manufacturer" "Samtec" (at 99.06 57.15 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "MPN" "TSW-107-07-G-S" (at 99.06 57.15 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "1x7 2.54 mm service header" (at 99.06 57.15 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "2f4afc5b-e4d1-5b92-92ed-541103588711"))
+		(pin "2" (uuid "fd786ed1-1167-5da7-8ab0-246d809f8aae"))
+		(pin "3" (uuid "2765713c-708f-52f1-8012-3389baa60862"))
+		(pin "4" (uuid "0d97e1a1-3088-5f05-8479-e0a6c36b09a0"))
+		(pin "5" (uuid "e00d5813-bf35-5f77-85b6-e19dbdcab6a5"))
+		(pin "6" (uuid "fd078497-2052-5a4e-9d6c-b62f3e450e3d"))
+		(pin "7" (uuid "c29588a5-d90e-53ff-b84c-9e273498928d"))
+		(instances (project "CubeSat_LoRa_Telemetry" (path "/c2e95518-48b4-5d84-95a3-81d1da8a866e/d91cac25-b066-5eb8-8455-6a30dc825b28" (reference "J3") (unit 1))))
+	)
+	(symbol (lib_id "power:GND") (at 78.74 58.42 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board no) (dnp no) (uuid "6520b697-bc25-5ce9-b98e-c6c381d7dda4")
+		(property "Reference" "#PWR701" (at 78.74 58.42 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 78.74 62.82 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 78.74 65.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 78.74 65.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Power symbol creates a global label with name \\\"GND\\\" , ground" (at 78.74 65.36 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "fa628517-3f56-50fd-94de-f59f77337f7c"))
+		(instances (project "CubeSat_LoRa_Telemetry" (path "/c2e95518-48b4-5d84-95a3-81d1da8a866e/d91cac25-b066-5eb8-8455-6a30dc825b28" (reference "#PWR701") (unit 1))))
+	)
+	(symbol (lib_id "Connector:TestPoint") (at 182.88 50.8 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "96821189-ba2f-5a42-b957-b4e32fc90803")
+		(property "Reference" "TP4" (at 184.785 48.26 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "RADIO_TXD" (at 184.785 49.53 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature" (at 184.785 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "https://www.keyelco.com/userAssets/file/M65p55.pdf" (at 184.785 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "test point" (at 184.785 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Manufacturer" "Keystone" (at 184.785 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "MPN" "5000" (at 184.785 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "THT miniature test loop, red" (at 184.785 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "77076739-27c7-5809-8056-781c8848277a"))
+		(instances (project "CubeSat_LoRa_Telemetry" (path "/c2e95518-48b4-5d84-95a3-81d1da8a866e/d91cac25-b066-5eb8-8455-6a30dc825b28" (reference "TP4") (unit 1))))
+	)
+	(symbol (lib_id "Connector:TestPoint") (at 198.12 50.8 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0045ebe9-8308-511e-9ab4-eab40a9bb81b")
+		(property "Reference" "TP5" (at 200.025 48.26 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "RADIO_RXD" (at 200.025 49.53 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature" (at 200.025 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "https://www.keyelco.com/userAssets/file/M65p55.pdf" (at 200.025 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "test point" (at 200.025 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Manufacturer" "Keystone" (at 200.025 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "MPN" "5000" (at 200.025 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "THT miniature test loop, red" (at 200.025 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "b45b69b2-4b8a-573c-a68b-945efd4d758f"))
+		(instances (project "CubeSat_LoRa_Telemetry" (path "/c2e95518-48b4-5d84-95a3-81d1da8a866e/d91cac25-b066-5eb8-8455-6a30dc825b28" (reference "TP5") (unit 1))))
+	)
+	(symbol (lib_id "Connector:TestPoint") (at 213.36 50.8 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ccaa3758-5ab5-56d0-b732-9df8e6c313d3")
+		(property "Reference" "TP6" (at 215.265 48.26 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "RADIO_AUX" (at 215.265 49.53 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature" (at 215.265 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "https://www.keyelco.com/userAssets/file/M65p55.pdf" (at 215.265 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "test point" (at 215.265 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Manufacturer" "Keystone" (at 215.265 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "MPN" "5000" (at 215.265 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "THT miniature test loop, red" (at 215.265 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "d0a8865c-7414-588f-b3c5-eee17dd4f742"))
+		(instances (project "CubeSat_LoRa_Telemetry" (path "/c2e95518-48b4-5d84-95a3-81d1da8a866e/d91cac25-b066-5eb8-8455-6a30dc825b28" (reference "TP6") (unit 1))))
+	)
+	(symbol (lib_id "Connector:TestPoint") (at 228.6 50.8 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3f6396e4-1619-5cac-b03f-662b4b307f79")
+		(property "Reference" "TP7" (at 230.505 48.26 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "RADIO_M0" (at 230.505 49.53 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature" (at 230.505 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "https://www.keyelco.com/userAssets/file/M65p55.pdf" (at 230.505 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "test point" (at 230.505 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Manufacturer" "Keystone" (at 230.505 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "MPN" "5000" (at 230.505 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "THT miniature test loop, red" (at 230.505 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "eb806e68-7d6f-5924-9c8a-9b685b0d1070"))
+		(instances (project "CubeSat_LoRa_Telemetry" (path "/c2e95518-48b4-5d84-95a3-81d1da8a866e/d91cac25-b066-5eb8-8455-6a30dc825b28" (reference "TP7") (unit 1))))
+	)
+	(symbol (lib_id "Connector:TestPoint") (at 243.84 50.8 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "b519aa87-0e90-56a1-ab5a-39636a28de8b")
+		(property "Reference" "TP8" (at 245.745 48.26 0) (effects (font (size 1.27 1.27)) (justify left)))
+		(property "Value" "RADIO_M1" (at 245.745 49.53 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Footprint" "TestPoint:TestPoint_Keystone_5000-5004_Miniature" (at 245.745 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Datasheet" "https://www.keyelco.com/userAssets/file/M65p55.pdf" (at 245.745 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Description" "test point" (at 245.745 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Manufacturer" "Keystone" (at 245.745 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "MPN" "5000" (at 245.745 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(property "Spec" "THT miniature test loop, red" (at 245.745 52.07 0) (effects (font (size 1.27 1.27)) (justify left) (hide yes)))
+		(pin "1" (uuid "c892f615-2683-5c3b-a18d-32b57bbd1bcd"))
+		(instances (project "CubeSat_LoRa_Telemetry" (path "/c2e95518-48b4-5d84-95a3-81d1da8a866e/d91cac25-b066-5eb8-8455-6a30dc825b28" (reference "TP8") (unit 1))))
+	)
+	(symbol (lib_id "Mechanical:MountingHole") (at 190.5 88.9 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "2adc4676-4167-5821-914e-098aba3ff290")
+		(property "Reference" "H1" (at 190.5 85.09 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "M3" (at 190.5 92.71 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 190.5 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 190.5 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Mounting Hole without connection" (at 190.5 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "-" (at 190.5 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "-" (at 190.5 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Spec" "M3 clearance hole, NPTH 3.2 mm, at the Project 06 positions" (at 190.5 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances (project "CubeSat_LoRa_Telemetry" (path "/c2e95518-48b4-5d84-95a3-81d1da8a866e/d91cac25-b066-5eb8-8455-6a30dc825b28" (reference "H1") (unit 1))))
+	)
+	(symbol (lib_id "Mechanical:MountingHole") (at 210.82 88.9 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "c2b215ba-104e-52c9-a3ee-8c1a905c0bbb")
+		(property "Reference" "H2" (at 210.82 85.09 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "M3" (at 210.82 92.71 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 210.82 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 210.82 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Mounting Hole without connection" (at 210.82 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "-" (at 210.82 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "-" (at 210.82 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Spec" "M3 clearance hole, NPTH 3.2 mm, at the Project 06 positions" (at 210.82 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances (project "CubeSat_LoRa_Telemetry" (path "/c2e95518-48b4-5d84-95a3-81d1da8a866e/d91cac25-b066-5eb8-8455-6a30dc825b28" (reference "H2") (unit 1))))
+	)
+	(symbol (lib_id "Mechanical:MountingHole") (at 231.14 88.9 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "a0c09332-fc59-5644-98ae-4d9f5decbe64")
+		(property "Reference" "H3" (at 231.14 85.09 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "M3" (at 231.14 92.71 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 231.14 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 231.14 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Mounting Hole without connection" (at 231.14 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "-" (at 231.14 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "-" (at 231.14 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Spec" "M3 clearance hole, NPTH 3.2 mm, at the Project 06 positions" (at 231.14 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances (project "CubeSat_LoRa_Telemetry" (path "/c2e95518-48b4-5d84-95a3-81d1da8a866e/d91cac25-b066-5eb8-8455-6a30dc825b28" (reference "H3") (unit 1))))
+	)
+	(symbol (lib_id "Mechanical:MountingHole") (at 251.46 88.9 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "271ce3ee-7130-5123-a5bb-ca9a49f72ef1")
+		(property "Reference" "H4" (at 251.46 85.09 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "M3" (at 251.46 92.71 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 251.46 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "~" (at 251.46 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Mounting Hole without connection" (at 251.46 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Manufacturer" "-" (at 251.46 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "MPN" "-" (at 251.46 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Spec" "M3 clearance hole, NPTH 3.2 mm, at the Project 06 positions" (at 251.46 95.25 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(instances (project "CubeSat_LoRa_Telemetry" (path "/c2e95518-48b4-5d84-95a3-81d1da8a866e/d91cac25-b066-5eb8-8455-6a30dc825b28" (reference "H4") (unit 1))))
+	)
+	(embedded_fonts no)
+)
